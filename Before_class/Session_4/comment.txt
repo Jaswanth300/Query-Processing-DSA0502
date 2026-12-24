@@ -1,0 +1,1 @@
+We have discussed and understood the basics of Python for data processing, the properties of machine-readable data, and how CSV, JSON, XML, and database schemas work together in data wrangling.

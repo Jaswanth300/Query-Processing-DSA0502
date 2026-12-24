@@ -1,0 +1,1 @@
+During the individual book reading activity, I studied the six-step Data Wrangling workflow (Discover, Structure, Clean, Enrich, Validate, and Publish) and understood how core tasks like deduplication, standardization, and validation prepare raw datasets such as restaurant records for reliable analysis.

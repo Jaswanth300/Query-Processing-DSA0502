@@ -1,0 +1,1 @@
+We have discussed and understood how Data Wrangling is performed through the six steps (Discover, Structure, Clean, Enrich, Validate, and Publish) and the core tasks of Data Wrangling using the Zomato restaurant dataset example.

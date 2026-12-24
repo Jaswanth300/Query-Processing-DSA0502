@@ -1,113 +1,36 @@
-# Query Processing — DSA0502
+# DSA0502 – Query Processing for Data Science
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Tests](https://github.com/Jaswanth300/Query-Processing-DSA0502/actions/workflows/python.yml/badge.svg)](https://github.com/Jaswanth300/Query-Processing-DSA0502/actions/workflows/python.yml)
-[![Course](https://img.shields.io/badge/Course-DSA0502-informational.svg)](#)
+Organized coursework, pre-class presentations, in-class activity notes, and after-class assignment submissions for **DSA0502 – Query Processing for Data Science**.
 
-A structured, hands-on course repository for learning the principles behind database query processing. The examples implement core relational operators and cost-based planning concepts using only the Python standard library.
-
-## Learning Objectives
-
-By the end of this course, learners should be able to:
-
-- Explain the stages of a database query lifecycle
-- Describe logical and physical query plans
-- Implement projection, selection, join, sorting, grouping, and aggregation
-- Compare nested-loop and hash join strategies
-- Apply selectivity and cardinality estimates
-- Reason about algorithmic and memory costs
-- Identify and apply basic query optimization techniques
+- **Student:** Naga Jaswanth (`192424300`)
+- **Faculty:** P. Vijayaragavan
+- **Template:** `templates/SIMATS_Assignment_Template.docx` (SIMATS Engineering format)
 
 ## Repository Structure
 
 ```text
-.
-├── src/query_processing/   Core operator and optimizer implementations
-├── examples/               Runnable demonstrations
-├── tests/                  Unit tests
-├── docs/                   Course and concept guides
-├── data/                   Small example datasets
-├── pyproject.toml          Package and test configuration
-└── CONTRIBUTING.md         Contribution guidelines
+Query - DSA0502/
+├── templates/
+│   └── SIMATS_Assignment_Template.docx
+├── Before_class/
+│   ├── Session_3/                  # 4-slide PPT & Viana comment (Data Wrangling Process & Tasks)
+│   └── Session_4/                  # 4-slide PPT & Viana comment (Python Basics & Machine-Readable Data)
+├── In_class/
+│   ├── Session_3/                  # Book Reading notes (DOCX, PDF) & Viana comment
+│   └── Session_4/                  # Group Debate notes (DOCX, PDF) & Viana comment
+├── After_class/
+│   ├── Session_3/                  # Assignment-1 / Task-1 MCQs (DOCX, PDF)
+│   └── Session_4/                  # Assignment-2 / Task-2 MCQs (DOCX, PDF)
+└── CO1_Assignment/                 # Reference CO1 assignment brief from portal
 ```
 
-## Quick Start
+## Completed Submissions (24-12-2026)
 
-Python 3.10 or newer is required.
-
-```bash
-git clone https://github.com/Jaswanth300/Query-Processing-DSA0502.git
-cd Query-Processing-DSA0502
-
-python3 -m venv .venv
-source .venv/bin/activate
-
-python -m pip install --upgrade pip
-python -m pip install -e .
-python examples/demo.py
-```
-
-## Core Concepts
-
-| Topic | Implementation |
-|---|---|
-| Relational selection | `filter_rows` |
-| Projection | `project` |
-| Nested-loop join | `nested_loop_join` |
-| Hash join | `hash_join` |
-| Sorting | `sort_rows` |
-| Grouping and aggregation | `aggregate` |
-| Distinct values | `distinct` |
-| Cardinality estimation | `estimate_cardinality` |
-| Join cost modeling | `estimate_join_cost` |
-| Physical join selection | `choose_join_method` |
-
-## Minimal Example
-
-```python
-from query_processing import filter_rows, project, nested_loop_join
-
-students = [
-    {"id": 1, "name": "Asha", "department": "CSE"},
-    {"id": 2, "name": "Ravi", "department": "ECE"},
-]
-
-courses = [
-    {"student_id": 1, "course": "Databases"},
-]
-
-cse_students = filter_rows(students, lambda row: row["department"] == "CSE")
-names = project(cse_students, ["name"])
-registrations = nested_loop_join(
-    students,
-    courses,
-    left_key="id",
-    right_key="student_id",
-)
-
-print(names)
-print(registrations)
-```
-
-## Running Tests
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-## Suggested Study Sequence
-
-1. Read `docs/COURSE_GUIDE.md`
-2. Run `examples/demo.py`
-3. Review `src/query_processing/operators.py`
-4. Use `tests/` to understand expected behavior
-5. Complete the exercises in `docs/EXERCISES.md`
-
-## Contributing
-
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and keep changes focused, documented, and tested.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+| Stage | Session | Topic / Activity | Files |
+| :--- | :--- | :--- | :--- |
+| Before Class | Session 3 | How is Data Wrangling performed? & Tasks of Data Wrangling | `Before_class/Session_3/Session3_Before_Class_Data_Wrangling.pptx` |
+| Before Class | Session 4 | Introduction to Python & Machine-Readable Data | `Before_class/Session_4/Session4_Before_Class_Python_Basics.pptx` |
+| In-Class | Session 3 | Book Reading (Individual): Data Wrangling Process & Tasks | `In_class/Session_3/Session3_Book_Reading_Notes.pdf` |
+| In-Class | Session 4 | Debate (Group of 4): Consistency Data vs. Inconsistency Data | `In_class/Session_4/Session4_Debate_Notes.pdf` |
+| After Class | Session 3 | Assignment-1 (Task-1: Unit 1 MCQs, Q1–Q5) | `After_class/Session_3/Session3_After_Class_Assignment1.pdf` |
+| After Class | Session 4 | Assignment-2 (Task-2: Python & Machine-Readable Data MCQs, Q6–Q10) | `After_class/Session_4/Session4_After_Class_Assignment2.pdf` |

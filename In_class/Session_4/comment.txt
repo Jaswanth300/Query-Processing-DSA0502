@@ -1,0 +1,1 @@
+In our group of 4 debate on Consistency Data and Inconsistency Data, we discussed how inconsistent formats, missing values, and duplicate IDs cause silent query failures and inaccurate analytics, while consistent, schema-enforced data ensures reliable joins, accurate billing, and trustworthy model outputs.
