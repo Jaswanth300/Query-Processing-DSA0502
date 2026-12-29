@@ -1,0 +1,1 @@
+We have reviewed the course material and understood how Python handles machine-readable data formats like CSV, JSON, and XML, as well as how XML structure relates to database schemas.

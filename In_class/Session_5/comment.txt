@@ -1,0 +1,1 @@
+During the Role-based Learning group activity, our group of 4 compared sample CSV, JSON, and XML files using the Python JSON documentation and discussed their structural differences for machine-readable data processing.

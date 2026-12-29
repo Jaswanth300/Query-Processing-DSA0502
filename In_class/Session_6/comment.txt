@@ -1,0 +1,1 @@
+During the group discussion of 4, we collaborated on solving the Pandas data wrangling exercises, specifically using unique() for distinct department IDs and groupby/value_counts to identify employees with multiple past jobs.

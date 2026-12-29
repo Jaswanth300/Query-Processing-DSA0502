@@ -1,0 +1,1 @@
+We have read the assigned material on Python pickle serialization and practiced writing Pandas queries to extract distinct department IDs and filter employees with two or more past jobs.
