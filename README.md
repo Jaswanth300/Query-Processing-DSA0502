@@ -20,7 +20,9 @@ Query - DSA0502/
 │   └── Session_4/                  # Group Debate notes (DOCX, PDF) & Viana comment
 ├── After_class/
 │   ├── Session_3/                  # Assignment-1 / Task-1 MCQs (DOCX, PDF)
-│   └── Session_4/                  # Assignment-2 / Task-2 MCQs (DOCX, PDF)
+│   ├── Session_4/                  # Assignment-2 / Task-2 MCQs (DOCX, PDF)
+│   ├── Session_5/                  # Task-3 MCQs: Q10–Q15 (DOCX, PDF)
+│   └── Session_6/                  # Task-3 MCQs: Q16–Q20 (DOCX, PDF)
 └── CO1_Assignment/                 # Reference CO1 assignment brief from portal
 ```
 
@@ -34,3 +36,5 @@ Query - DSA0502/
 | In-Class | Session 4 | Debate (Group of 4): Consistency Data vs. Inconsistency Data | `In_class/Session_4/Session4_Debate_Notes.pdf` |
 | After Class | Session 3 | Assignment-1 (Task-1: Unit 1 MCQs, Q1–Q5) | `After_class/Session_3/Session3_After_Class_Assignment1.pdf` |
 | After Class | Session 4 | Assignment-2 (Task-2: Python & Machine-Readable Data MCQs, Q6–Q10) | `After_class/Session_4/Session4_After_Class_Assignment2.pdf` |
+| After Class | Session 5 | Task-3: MCQs (Q10–Q15) | `After_class/Session_5/Session5_After_Class_Task3.pdf` |
+| After Class | Session 6 | Task-3: MCQs (Q16–Q20) | `After_class/Session_6/Session6_After_Class_Task3.pdf` |
