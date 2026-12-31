@@ -1,0 +1,1 @@
+During the Book Reading activity in our group of 4, we studied how Python SQL libraries connect to SQLite, MySQL, and PostgreSQL and discussed writing SELECT queries to retrieve and filter records cleanly.

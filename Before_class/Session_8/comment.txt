@@ -1,0 +1,1 @@
+We have reviewed the assigned reading on SQLite, MySQL, and PostgreSQL along with Python's sqlite3 documentation, and verified our Python database environment for creating tables and selecting records.
