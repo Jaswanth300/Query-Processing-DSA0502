@@ -1,0 +1,89 @@
+{
+  "total_reports": 100,
+  "flattened_tests": 219,
+  "exceptions": 5,
+  "key_paths": {
+    "collected_at": [
+      "str"
+    ],
+    "corrupt": [
+      "bool"
+    ],
+    "lab_report_id": [
+      "str"
+    ],
+    "ordered_by": [
+      "dict"
+    ],
+    "ordered_by.department": [
+      "str"
+    ],
+    "ordered_by.doctor_id": [
+      "str"
+    ],
+    "ordered_by.name": [
+      "str"
+    ],
+    "patient_ref": [
+      "NoneType",
+      "str"
+    ],
+    "status": [
+      "int",
+      "str"
+    ],
+    "tests": [
+      "NoneType",
+      "list",
+      "str"
+    ],
+    "tests[].code": [
+      "str"
+    ],
+    "tests[].name": [
+      "str"
+    ],
+    "tests[].ref_range": [
+      "NoneType",
+      "dict"
+    ],
+    "tests[].ref_range.high": [
+      "float"
+    ],
+    "tests[].ref_range.low": [
+      "float"
+    ],
+    "tests[].unit": [
+      "str"
+    ],
+    "tests[].value": [
+      "float",
+      "str"
+    ]
+  },
+  "flag_rates": {
+    "CHOL": {
+      "NORMAL": 60.7,
+      "UNKNOWN": 18.0,
+      "LOW": 11.5,
+      "HIGH": 9.8
+    },
+    "GLU-F": {
+      "UNKNOWN": 24.5,
+      "NORMAL": 53.1,
+      "HIGH": 12.2,
+      "LOW": 10.2
+    },
+    "HB": {
+      "HIGH": 16.1,
+      "LOW": 19.6,
+      "NORMAL": 35.7,
+      "UNKNOWN": 28.6
+    },
+    "TSH": {
+      "NORMAL": 49.1,
+      "HIGH": 13.2,
+      "UNKNOWN": 37.7
+    }
+  }
+}

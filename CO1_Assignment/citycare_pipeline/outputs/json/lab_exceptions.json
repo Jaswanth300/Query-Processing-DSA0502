@@ -1,0 +1,27 @@
+[
+  {
+    "index": 95,
+    "report_id": "LR-BAD-1",
+    "reason": "MISSING_REQUIRED_KEYS_OR_TESTS"
+  },
+  {
+    "index": 96,
+    "report_id": "",
+    "reason": "MISSING_REQUIRED_KEYS_OR_TESTS"
+  },
+  {
+    "index": 97,
+    "report_id": null,
+    "reason": "MISSING_REQUIRED_KEYS_OR_TESTS"
+  },
+  {
+    "index": 98,
+    "report_id": "LR-BAD-4",
+    "reason": "MISSING_REQUIRED_KEYS_OR_TESTS"
+  },
+  {
+    "index": 99,
+    "report_id": null,
+    "reason": "MISSING_REQUIRED_KEYS_OR_TESTS"
+  }
+]

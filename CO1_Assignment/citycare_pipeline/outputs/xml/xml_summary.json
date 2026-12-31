@@ -1,0 +1,9 @@
+{
+  "total_dispenses_in": 100,
+  "clean_dispenses_out": 94,
+  "clean_items_out": 280,
+  "issues_logged": 34,
+  "total_mismatches": 17,
+  "largest_discrepancy": 116.25,
+  "malformed_parse_error": "ParseError: mismatched tag: line 1, column 42"
+}

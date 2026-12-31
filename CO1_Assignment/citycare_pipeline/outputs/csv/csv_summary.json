@@ -1,0 +1,44 @@
+{
+  "input_rows": 207,
+  "clean_rows": 174,
+  "rejected_rows": 24,
+  "duplicates_removed": 9,
+  "reconciled": true,
+  "unique_patients": 149,
+  "missing_counts": {
+    "phone": 18,
+    "department": 19,
+    "fee_paid": 72,
+    "dob": 30,
+    "gender": 18
+  },
+  "top_departments": [
+    [
+      "Cardiology",
+      41
+    ],
+    [
+      "Paediatrics",
+      38
+    ],
+    [
+      "General Medicine",
+      37
+    ],
+    [
+      "Orthopaedics",
+      36
+    ],
+    [
+      "ENT",
+      31
+    ]
+  ],
+  "dept_fees": {
+    "Cardiology": 19701.0,
+    "ENT": 18002.0,
+    "General Medicine": 26701.5,
+    "Orthopaedics": 21652.5,
+    "Paediatrics": 23351.0
+  }
+}

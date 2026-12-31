@@ -1,0 +1,1394 @@
+[
+  {
+    "visit_id": "1",
+    "patient_id": "P1002",
+    "full_name": "Vikram Reddy",
+    "department_name": "ENT",
+    "visit_date": "2026-10-28",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "2",
+    "patient_id": "P1004",
+    "full_name": "Sneha Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-28",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "3",
+    "patient_id": "P1005",
+    "full_name": "Priya Rao",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-08",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "4",
+    "patient_id": "P1006",
+    "full_name": "Kavya Kumar",
+    "department_name": "ENT",
+    "visit_date": "2026-10-19",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "5",
+    "patient_id": "P1007",
+    "full_name": "Mohammed Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-08",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "6",
+    "patient_id": "P1008",
+    "full_name": "Mohammed Iyer",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-18",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "7",
+    "patient_id": "P1009",
+    "full_name": "Sneha Nair",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-25",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "8",
+    "patient_id": "P1010",
+    "full_name": "Mohammed Sharma",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-01",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "9",
+    "patient_id": "P1011",
+    "full_name": "Kavya Menon",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-18",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "10",
+    "patient_id": "P1012",
+    "full_name": "Vikram Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-08",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "11",
+    "patient_id": "P1013",
+    "full_name": "Priya Kumar",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-16",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "12",
+    "patient_id": "P1015",
+    "full_name": "Karthik Irfan",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-21",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "13",
+    "patient_id": "P1016",
+    "full_name": "Meera Reddy",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-26",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "14",
+    "patient_id": "P1017",
+    "full_name": "Karthik Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-19",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "15",
+    "patient_id": "P1018",
+    "full_name": "Vikram Nair",
+    "department_name": "ENT",
+    "visit_date": "2026-10-29",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "16",
+    "patient_id": "P1019",
+    "full_name": "Suresh Sharma",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-21",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "17",
+    "patient_id": "P1020",
+    "full_name": "Vikram Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-06",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "18",
+    "patient_id": "P1021",
+    "full_name": "Kavya Rao",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-05",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "19",
+    "patient_id": "P1022",
+    "full_name": "Kavya Rao",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-02",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "20",
+    "patient_id": "P1024",
+    "full_name": "Priya Reddy",
+    "department_name": "ENT",
+    "visit_date": "2026-10-24",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "21",
+    "patient_id": "P1025",
+    "full_name": "Lakshmi Sharma",
+    "department_name": "ENT",
+    "visit_date": "2026-10-02",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "22",
+    "patient_id": "P1026",
+    "full_name": "Rahul Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-09",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "23",
+    "patient_id": "P1027",
+    "full_name": "Anitha Rao",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-11",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "24",
+    "patient_id": "P1028",
+    "full_name": "Ravi Iyer",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-03",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "25",
+    "patient_id": "P1029",
+    "full_name": "Suresh Iyer",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-13",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "26",
+    "patient_id": "P1030",
+    "full_name": "Karthik Rao",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-22",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "27",
+    "patient_id": "P1031",
+    "full_name": "Suresh Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-16",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "28",
+    "patient_id": "P1032",
+    "full_name": "Arjun Menon",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-08",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "29",
+    "patient_id": "P1033",
+    "full_name": "Suresh Menon",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-24",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "30",
+    "patient_id": "P1035",
+    "full_name": "Arjun Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-15",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "31",
+    "patient_id": "P1036",
+    "full_name": "Divya Kumar",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-13",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "32",
+    "patient_id": "P1037",
+    "full_name": "Meera Reddy",
+    "department_name": "ENT",
+    "visit_date": "2026-10-27",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "33",
+    "patient_id": "P1038",
+    "full_name": "Mohammed Iyer",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-15",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "34",
+    "patient_id": "P1039",
+    "full_name": "Kavya Iyer",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-12",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "35",
+    "patient_id": "P1040",
+    "full_name": "Priya Kumar",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-15",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "36",
+    "patient_id": "P1041",
+    "full_name": "Karthik Kumar",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-23",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "37",
+    "patient_id": "P1042",
+    "full_name": "Rahul Kumar",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-28",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "38",
+    "patient_id": "P1043",
+    "full_name": "Arjun Irfan",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-15",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "39",
+    "patient_id": "P1044",
+    "full_name": "Meera Reddy",
+    "department_name": "ENT",
+    "visit_date": "2026-10-06",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "40",
+    "patient_id": "P1045",
+    "full_name": "Divya Rao",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-25",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "41",
+    "patient_id": "P1046",
+    "full_name": "Anitha Rao",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-17",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "42",
+    "patient_id": "P1047",
+    "full_name": "Meera Rao",
+    "department_name": "ENT",
+    "visit_date": "2026-10-23",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "43",
+    "patient_id": "P1048",
+    "full_name": "Rahul Rao",
+    "department_name": "ENT",
+    "visit_date": "2026-10-23",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "44",
+    "patient_id": "P1049",
+    "full_name": "Divya Kumar",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-09",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "45",
+    "patient_id": "P1050",
+    "full_name": "Suresh Kumar",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-25",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "46",
+    "patient_id": "P1051",
+    "full_name": "Arjun Menon",
+    "department_name": "ENT",
+    "visit_date": "2026-10-24",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "47",
+    "patient_id": "P1053",
+    "full_name": "Suresh Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-06",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "48",
+    "patient_id": "P1054",
+    "full_name": "Meera Rao",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-29",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "49",
+    "patient_id": "P1055",
+    "full_name": "Suresh Kumar",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-21",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "50",
+    "patient_id": "P1056",
+    "full_name": "Meera Nair",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-23",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "51",
+    "patient_id": "P1059",
+    "full_name": "Karthik Kumar",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-05",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "52",
+    "patient_id": "P1060",
+    "full_name": "Meera Reddy",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-05",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "53",
+    "patient_id": "P1061",
+    "full_name": "Vikram Rao",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-16",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "54",
+    "patient_id": "P1062",
+    "full_name": "Vikram Iyer",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-14",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "55",
+    "patient_id": "P1063",
+    "full_name": "Rahul Irfan",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-28",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "56",
+    "patient_id": "P1064",
+    "full_name": "Sneha Rao",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-28",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "57",
+    "patient_id": "P1065",
+    "full_name": "Anitha Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-23",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "58",
+    "patient_id": "P1066",
+    "full_name": "Rahul Kumar",
+    "department_name": "ENT",
+    "visit_date": "2026-10-26",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "59",
+    "patient_id": "P1067",
+    "full_name": "Priya Menon",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-01",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "60",
+    "patient_id": "P1068",
+    "full_name": "Sneha Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-13",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "61",
+    "patient_id": "P1069",
+    "full_name": "Karthik Iyer",
+    "department_name": "ENT",
+    "visit_date": "2026-10-29",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "62",
+    "patient_id": "P1070",
+    "full_name": "Divya Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-10",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "63",
+    "patient_id": "P1071",
+    "full_name": "Sneha Iyer",
+    "department_name": "ENT",
+    "visit_date": "2026-10-30",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "64",
+    "patient_id": "P1074",
+    "full_name": "Priya Nair",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-02",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "65",
+    "patient_id": "P1075",
+    "full_name": "Meera Sharma",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-21",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "66",
+    "patient_id": "P1076",
+    "full_name": "Priya Menon",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-21",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "67",
+    "patient_id": "P1078",
+    "full_name": "Kavya Reddy",
+    "department_name": "ENT",
+    "visit_date": "2026-10-18",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "68",
+    "patient_id": "P1079",
+    "full_name": "Rahul Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-24",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "69",
+    "patient_id": "P1080",
+    "full_name": "Meera Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-02",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "70",
+    "patient_id": "P1081",
+    "full_name": "Meera Nair",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-19",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "71",
+    "patient_id": "P1082",
+    "full_name": "Kavya Nair",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-29",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "72",
+    "patient_id": "P1083",
+    "full_name": "Anitha Sharma",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-27",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "73",
+    "patient_id": "P1084",
+    "full_name": "Divya Sharma",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-20",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "74",
+    "patient_id": "P1085",
+    "full_name": "Meera Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-26",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "75",
+    "patient_id": "P1087",
+    "full_name": "Anitha Irfan",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-06",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "76",
+    "patient_id": "P1088",
+    "full_name": "Ravi Irfan",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-20",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "77",
+    "patient_id": "P1089",
+    "full_name": "Anitha Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-20",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "78",
+    "patient_id": "P1090",
+    "full_name": "Lakshmi Menon",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-27",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "79",
+    "patient_id": "P1091",
+    "full_name": "Anitha Sharma",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-11",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "80",
+    "patient_id": "P1093",
+    "full_name": "Rahul Sharma",
+    "department_name": "ENT",
+    "visit_date": "2026-10-06",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "81",
+    "patient_id": "P1094",
+    "full_name": "Suresh Menon",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-20",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "82",
+    "patient_id": "P1095",
+    "full_name": "Karthik Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-12",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "83",
+    "patient_id": "P1096",
+    "full_name": "Arjun Menon",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-11",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "84",
+    "patient_id": "P1097",
+    "full_name": "Kavya Sharma",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-17",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "85",
+    "patient_id": "P1098",
+    "full_name": "Rahul Sharma",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-13",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "86",
+    "patient_id": "P1099",
+    "full_name": "Divya Irfan",
+    "department_name": "ENT",
+    "visit_date": "2026-10-13",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "87",
+    "patient_id": "P1100",
+    "full_name": "Mohammed Rao",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-10",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "88",
+    "patient_id": "P1101",
+    "full_name": "Rahul Irfan",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-06",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "89",
+    "patient_id": "P1102",
+    "full_name": "Rahul Menon",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-19",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "90",
+    "patient_id": "P1103",
+    "full_name": "Mohammed Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-04",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "91",
+    "patient_id": "P1104",
+    "full_name": "Vikram Irfan",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-13",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "92",
+    "patient_id": "P1105",
+    "full_name": "Sneha Nair",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-16",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "93",
+    "patient_id": "P1106",
+    "full_name": "Priya Irfan",
+    "department_name": "ENT",
+    "visit_date": "2026-10-04",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "94",
+    "patient_id": "P1107",
+    "full_name": "Kavya Menon",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-01",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "95",
+    "patient_id": "P1108",
+    "full_name": "Arjun Kumar",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-01",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "96",
+    "patient_id": "P1109",
+    "full_name": "Kavya Sharma",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-26",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "97",
+    "patient_id": "P1110",
+    "full_name": "Ravi Reddy",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-02",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "98",
+    "patient_id": "P1111",
+    "full_name": "Rahul Sharma",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-06",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "99",
+    "patient_id": "P1112",
+    "full_name": "Vikram Irfan",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-15",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "100",
+    "patient_id": "P1113",
+    "full_name": "Lakshmi Sharma",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-17",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "101",
+    "patient_id": "P1114",
+    "full_name": "Anitha Reddy",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-22",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "102",
+    "patient_id": "P1115",
+    "full_name": "Sneha Iyer",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-13",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "103",
+    "patient_id": "P1116",
+    "full_name": "Divya Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-29",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "104",
+    "patient_id": "P1117",
+    "full_name": "Vikram Rao",
+    "department_name": "ENT",
+    "visit_date": "2026-10-07",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "105",
+    "patient_id": "P1118",
+    "full_name": "Sneha Menon",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-23",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "106",
+    "patient_id": "P1119",
+    "full_name": "Sneha Nair",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-06",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "107",
+    "patient_id": "P1120",
+    "full_name": "Karthik Irfan",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-28",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "108",
+    "patient_id": "P1121",
+    "full_name": "Karthik Nair",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-29",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "109",
+    "patient_id": "P1122",
+    "full_name": "Suresh Rao",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-29",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "110",
+    "patient_id": "P1123",
+    "full_name": "Rahul Iyer",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-07",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "111",
+    "patient_id": "P1124",
+    "full_name": "Mohammed Sharma",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-05",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "112",
+    "patient_id": "P1125",
+    "full_name": "Kavya Irfan",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-17",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "113",
+    "patient_id": "P1126",
+    "full_name": "Arjun Menon",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-29",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "114",
+    "patient_id": "P1127",
+    "full_name": "Karthik Sharma",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-18",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "115",
+    "patient_id": "P1128",
+    "full_name": "Arjun Nair",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-07",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "116",
+    "patient_id": "P1129",
+    "full_name": "Lakshmi Sharma",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-30",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "117",
+    "patient_id": "P1130",
+    "full_name": "Vikram Menon",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-19",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "118",
+    "patient_id": "P1131",
+    "full_name": "Lakshmi Kumar",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-22",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "119",
+    "patient_id": "P1132",
+    "full_name": "Sneha Iyer",
+    "department_name": "ENT",
+    "visit_date": "2026-10-28",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "120",
+    "patient_id": "P1133",
+    "full_name": "Meera Iyer",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-28",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "121",
+    "patient_id": "P1134",
+    "full_name": "Priya Rao",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-30",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "122",
+    "patient_id": "P1135",
+    "full_name": "Arjun Sharma",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-15",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "123",
+    "patient_id": "P1136",
+    "full_name": "Priya Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-14",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "124",
+    "patient_id": "P1137",
+    "full_name": "Mohammed Iyer",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-21",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "125",
+    "patient_id": "P1138",
+    "full_name": "Kavya Kumar",
+    "department_name": "ENT",
+    "visit_date": "2026-10-13",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "126",
+    "patient_id": "P1139",
+    "full_name": "Divya Nair",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-29",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "127",
+    "patient_id": "P1140",
+    "full_name": "Lakshmi Menon",
+    "department_name": "ENT",
+    "visit_date": "2026-10-25",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "128",
+    "patient_id": "P1141",
+    "full_name": "Anitha Iyer",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-13",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "129",
+    "patient_id": "P1142",
+    "full_name": "Divya Kumar",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-06",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "130",
+    "patient_id": "P1143",
+    "full_name": "Karthik Sharma",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-23",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "131",
+    "patient_id": "P1144",
+    "full_name": "Divya Nair",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-27",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "132",
+    "patient_id": "P1145",
+    "full_name": "Lakshmi Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-15",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "133",
+    "patient_id": "P1146",
+    "full_name": "Suresh Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-14",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "134",
+    "patient_id": "P1147",
+    "full_name": "Meera Kumar",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-12",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "135",
+    "patient_id": "P1148",
+    "full_name": "Suresh Irfan",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-24",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "136",
+    "patient_id": "P1149",
+    "full_name": "Vikram Iyer",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-30",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "137",
+    "patient_id": "P1150",
+    "full_name": "Ravi Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-02",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "138",
+    "patient_id": "P1151",
+    "full_name": "Karthik Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-29",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "139",
+    "patient_id": "P1152",
+    "full_name": "Divya Irfan",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-22",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "140",
+    "patient_id": "P1153",
+    "full_name": "Arjun Irfan",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-30",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "141",
+    "patient_id": "P1154",
+    "full_name": "Arjun Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-24",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "142",
+    "patient_id": "P1155",
+    "full_name": "Anitha Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-11",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "143",
+    "patient_id": "P1156",
+    "full_name": "Rahul Menon",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-25",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "144",
+    "patient_id": "P1158",
+    "full_name": "Vikram Iyer",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-21",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "145",
+    "patient_id": "P1159",
+    "full_name": "Lakshmi Sharma",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-02",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "146",
+    "patient_id": "P1160",
+    "full_name": "Arjun Irfan",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-02",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "147",
+    "patient_id": "P1002",
+    "full_name": "Vikram Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-30",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "148",
+    "patient_id": "P1062",
+    "full_name": "Vikram Iyer",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-08",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "149",
+    "patient_id": "P1024",
+    "full_name": "Priya Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-19",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "150",
+    "patient_id": "P1146",
+    "full_name": "Suresh Rao",
+    "department_name": "ENT",
+    "visit_date": "2026-10-11",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "151",
+    "patient_id": "P1077",
+    "full_name": "Priya Iyer",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-23",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "152",
+    "patient_id": "P1026",
+    "full_name": "Rahul Reddy",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-09",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "153",
+    "patient_id": "P1111",
+    "full_name": "Rahul Sharma",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-26",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "154",
+    "patient_id": "P1024",
+    "full_name": "Priya Reddy",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-18",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "155",
+    "patient_id": "P1036",
+    "full_name": "Divya Kumar",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-08",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "156",
+    "patient_id": "P1035",
+    "full_name": "Arjun Reddy",
+    "department_name": "ENT",
+    "visit_date": "2026-10-28",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "157",
+    "patient_id": "P1123",
+    "full_name": "Rahul Iyer",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-09",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "158",
+    "patient_id": "P1152",
+    "full_name": "Divya Irfan",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-03",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "159",
+    "patient_id": "P1153",
+    "full_name": "Arjun Irfan",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-21",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "160",
+    "patient_id": "P1003",
+    "full_name": "Priya Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-01",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "161",
+    "patient_id": "P1037",
+    "full_name": "Meera Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-15",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "162",
+    "patient_id": "P1088",
+    "full_name": "Ravi Irfan",
+    "department_name": "ENT",
+    "visit_date": "2026-10-14",
+    "fee_amount": "600"
+  },
+  {
+    "visit_id": "163",
+    "patient_id": "P1111",
+    "full_name": "Rahul Sharma",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-23",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "164",
+    "patient_id": "P1094",
+    "full_name": "Suresh Menon",
+    "department_name": "General Medicine",
+    "visit_date": "2026-10-20",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "165",
+    "patient_id": "P1159",
+    "full_name": "Lakshmi Sharma",
+    "department_name": "ENT",
+    "visit_date": "2026-10-06",
+    "fee_amount": ""
+  },
+  {
+    "visit_id": "166",
+    "patient_id": "P1036",
+    "full_name": "Divya Kumar",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-06",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "167",
+    "patient_id": "P1125",
+    "full_name": "Kavya Irfan",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-27",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "168",
+    "patient_id": "P1057",
+    "full_name": "Karthik Reddy",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-04",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "169",
+    "patient_id": "P1139",
+    "full_name": "Divya Nair",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-12",
+    "fee_amount": "500"
+  },
+  {
+    "visit_id": "170",
+    "patient_id": "P1054",
+    "full_name": "Meera Rao",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-27",
+    "fee_amount": "1500"
+  },
+  {
+    "visit_id": "171",
+    "patient_id": "P1153",
+    "full_name": "Arjun Irfan",
+    "department_name": "ENT",
+    "visit_date": "2026-10-09",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "172",
+    "patient_id": "P1101",
+    "full_name": "Rahul Irfan",
+    "department_name": "Orthopaedics",
+    "visit_date": "2026-10-24",
+    "fee_amount": "1200.5"
+  },
+  {
+    "visit_id": "173",
+    "patient_id": "P1149",
+    "full_name": "Vikram Iyer",
+    "department_name": "Paediatrics",
+    "visit_date": "2026-10-14",
+    "fee_amount": "850"
+  },
+  {
+    "visit_id": "174",
+    "patient_id": "P1141",
+    "full_name": "Anitha Iyer",
+    "department_name": "Cardiology",
+    "visit_date": "2026-10-15",
+    "fee_amount": ""
+  }
+]

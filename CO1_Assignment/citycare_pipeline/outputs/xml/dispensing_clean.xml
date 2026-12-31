@@ -1,0 +1,753 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pharmacy_dispensing branch="Hospital-B">
+  <dispense id="RX-88001" date="2026-10-12" patient_id="P1111">
+    <items>
+      <item drug_code="MET500" qty="6" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="12" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">105.00</total>
+  </dispense>
+  <dispense id="RX-88002" date="2026-10-05" patient_id="P1148">
+    <items>
+      <item drug_code="CTZ10" qty="10" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">30.00</total>
+  </dispense>
+  <dispense id="RX-88003" date="2026-10-24" patient_id="P1049">
+    <items>
+      <item drug_code="AMX500" qty="7" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="3" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="10" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="14" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="10" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">184.50</total>
+  </dispense>
+  <dispense id="RX-88004" date="2026-10-14" patient_id="P1102">
+    <items>
+      <item drug_code="CTZ10" qty="5" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">70.00</total>
+  </dispense>
+  <dispense id="RX-88005" date="2026-10-22" patient_id="P1036">
+    <items>
+      <item drug_code="PCM650" qty="13" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="11" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">148.25</total>
+  </dispense>
+  <dispense id="RX-88006" date="2026-10-16" patient_id="P1024">
+    <items>
+      <item drug_code="CTZ10" qty="4" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">12.00</total>
+  </dispense>
+  <dispense id="RX-88007" date="2026-10-13" patient_id="P1099">
+    <items>
+      <item drug_code="AMX500" qty="1" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="PCM650" qty="11" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="9" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="1" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">115.75</total>
+  </dispense>
+  <dispense id="RX-88008" date="2026-10-12" patient_id="P1044">
+    <items>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="11" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">91.50</total>
+  </dispense>
+  <dispense id="RX-88009" date="2026-10-23" patient_id="P1133">
+    <items>
+      <item drug_code="ATO10" qty="10" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="3" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="AMX500" qty="2" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">109.50</total>
+  </dispense>
+  <dispense id="RX-88010" date="2026-10-26" patient_id="P1088">
+    <items>
+      <item drug_code="MET500" qty="13" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="8" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="2" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">124.00</total>
+  </dispense>
+  <dispense id="RX-88011" date="2026-10-08" patient_id="P1057">
+    <items>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="11" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="PCM650" qty="15" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="MET500" qty="6" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">146.25</total>
+  </dispense>
+  <dispense id="RX-88012" date="2026-10-24" patient_id="P1069">
+    <items>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="14" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">51.00</total>
+  </dispense>
+  <dispense id="RX-88013" date="2026-10-04" patient_id="P1040">
+    <items>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="15" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="14" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="3" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="15" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">249.00</total>
+  </dispense>
+  <dispense id="RX-88014" date="2026-10-17" patient_id="P1148">
+    <items>
+      <item drug_code="CTZ10" qty="2" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="8" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="AMX500" qty="4" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="PCM650" qty="2" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">72.50</total>
+  </dispense>
+  <dispense id="RX-88015" date="2026-10-09" patient_id="P1067">
+    <items>
+      <item drug_code="CTZ10" qty="4" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="13" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="14" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="PCM650" qty="8" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="MET500" qty="3" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">187.50</total>
+  </dispense>
+  <dispense id="RX-88016" date="2026-10-26" patient_id="P1026">
+    <items>
+      <item drug_code="PCM650" qty="8" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="CTZ10" qty="3" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="14" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">108.00</total>
+  </dispense>
+  <dispense id="RX-88017" date="2026-10-10" patient_id="P1081">
+    <items>
+      <item drug_code="AMX500" qty="14" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="PCM650" qty="14" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="ATO10" qty="8" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="CTZ10" qty="5" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">157.50</total>
+  </dispense>
+  <dispense id="RX-88018" date="2026-10-14" patient_id="P1066">
+    <items>
+      <item drug_code="ATO10" qty="11" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="13" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="10" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="11" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">174.75</total>
+  </dispense>
+  <dispense id="RX-88019" date="2026-10-20" patient_id="P1087">
+    <items>
+      <item drug_code="PCM650" qty="6" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">13.50</total>
+  </dispense>
+  <dispense id="RX-88020" date="2026-10-20" patient_id="P1075">
+    <items>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="1" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">32.50</total>
+  </dispense>
+  <dispense id="RX-88021" date="2026-10-13" patient_id="P1021">
+    <items>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="2" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="11" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">142.75</total>
+  </dispense>
+  <dispense id="RX-88022" date="2026-10-10" patient_id="P1059">
+    <items>
+      <item drug_code="PCM650" qty="6" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">13.50</total>
+  </dispense>
+  <dispense id="RX-88023" date="2026-10-28" patient_id="P1122">
+    <items>
+      <item drug_code="ATO10" qty="10" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="11" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">84.75</total>
+  </dispense>
+  <dispense id="RX-88024" date="2026-10-21" patient_id="P1112">
+    <items>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="5" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="MET500" qty="14" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">118.25</total>
+  </dispense>
+  <dispense id="RX-88025" date="2026-10-01" patient_id="P1074">
+    <items>
+      <item drug_code="AMX500" qty="10" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="1" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">59.50</total>
+  </dispense>
+  <dispense id="RX-88026" date="2026-10-23" patient_id="P1102">
+    <items>
+      <item drug_code="CTZ10" qty="7" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">61.50</total>
+  </dispense>
+  <dispense id="RX-88027" date="2026-10-24" patient_id="P1070">
+    <items>
+      <item drug_code="PCM650" qty="5" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="5" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">98.75</total>
+  </dispense>
+  <dispense id="RX-88028" date="2026-10-01" patient_id="P1013">
+    <items>
+      <item drug_code="PCM650" qty="1" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="4" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">14.25</total>
+  </dispense>
+  <dispense id="RX-88029" date="2026-10-15" patient_id="P1128">
+    <items>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="9" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">85.50</total>
+  </dispense>
+  <dispense id="RX-88030" date="2026-10-27" patient_id="P1065">
+    <items>
+      <item drug_code="MET500" qty="4" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="13" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="11" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">120.25</total>
+  </dispense>
+  <dispense id="RX-88031" date="2026-10-24" patient_id="P1083">
+    <items>
+      <item drug_code="MET500" qty="6" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="14" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="2" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">84.00</total>
+  </dispense>
+  <dispense id="RX-88032" date="2026-10-09" patient_id="P1004">
+    <items>
+      <item drug_code="AMX500" qty="10" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="8" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">93.00</total>
+  </dispense>
+  <dispense id="RX-88033" date="2026-10-16" patient_id="P1023">
+    <items>
+      <item drug_code="AMX500" qty="6" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">27.00</total>
+  </dispense>
+  <dispense id="RX-88034" date="2026-10-08" patient_id="P1028">
+    <items>
+      <item drug_code="PCM650" qty="6" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="5" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">114.00</total>
+  </dispense>
+  <dispense id="RX-88035" date="2026-10-18" patient_id="P1049">
+    <items>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="5" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">105.75</total>
+  </dispense>
+  <dispense id="RX-88036" date="2026-10-06" patient_id="P1130">
+    <items>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="3" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="AMX500" qty="6" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="6" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">112.50</total>
+  </dispense>
+  <dispense id="RX-88037" date="2026-10-05" patient_id="P1018">
+    <items>
+      <item drug_code="AMX500" qty="4" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">73.00</total>
+  </dispense>
+  <dispense id="RX-88038" date="2026-10-23" patient_id="P1126">
+    <items>
+      <item drug_code="PCM650" qty="15" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="11" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="15" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">165.75</total>
+  </dispense>
+  <dispense id="RX-88039" date="2026-10-24" patient_id="P1016">
+    <items>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">30.00</total>
+  </dispense>
+  <dispense id="RX-88040" date="2026-10-07" patient_id="P1078">
+    <items>
+      <item drug_code="ATO10" qty="4" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="11" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">84.50</total>
+  </dispense>
+  <dispense id="RX-88041" date="2026-10-18" patient_id="P1046">
+    <items>
+      <item drug_code="CTZ10" qty="3" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="9" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="6" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="9" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">150.75</total>
+  </dispense>
+  <dispense id="RX-88042" date="2026-10-11" patient_id="P1141">
+    <items>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="13" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="12" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">119.25</total>
+  </dispense>
+  <dispense id="RX-88043" date="2026-10-01" patient_id="P1115">
+    <items>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="1" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="12" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="15" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="9" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">205.50</total>
+  </dispense>
+  <dispense id="RX-88044" date="2026-10-12" patient_id="P1025">
+    <items>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="2" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="10" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">79.50</total>
+  </dispense>
+  <dispense id="RX-88045" date="2026-10-06" patient_id="P1084">
+    <items>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="15" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="7" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="MET500" qty="2" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">175.25</total>
+  </dispense>
+  <dispense id="RX-88046" date="2026-10-21" patient_id="P1155">
+    <items>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="12" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="8" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="10" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">177.00</total>
+  </dispense>
+  <dispense id="RX-88047" date="2026-10-05" patient_id="P1075">
+    <items>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="12" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="PCM650" qty="3" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">113.25</total>
+  </dispense>
+  <dispense id="RX-88048" date="2026-10-07" patient_id="P1102">
+    <items>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="11" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">91.50</total>
+  </dispense>
+  <dispense id="RX-88049" date="2026-10-12" patient_id="P1106">
+    <items>
+      <item drug_code="AMX500" qty="10" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="1" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="4" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="6" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="MET500" qty="12" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">151.50</total>
+  </dispense>
+  <dispense id="RX-88050" date="2026-10-20" patient_id="P1014">
+    <items>
+      <item drug_code="CTZ10" qty="12" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">36.00</total>
+  </dispense>
+  <dispense id="RX-88051" date="2026-10-07" patient_id="P1121">
+    <items>
+      <item drug_code="ATO10" qty="12" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="CTZ10" qty="1" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="15" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="1" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="1" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">164.25</total>
+  </dispense>
+  <dispense id="RX-88052" date="2026-10-15" patient_id="P1159">
+    <items>
+      <item drug_code="CTZ10" qty="5" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="11" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="7" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">103.00</total>
+  </dispense>
+  <dispense id="RX-88053" date="2026-10-20" patient_id="P1081">
+    <items>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">54.00</total>
+  </dispense>
+  <dispense id="RX-88054" date="2026-10-13" patient_id="P1079">
+    <items>
+      <item drug_code="CTZ10" qty="9" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="1" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="15" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">100.50</total>
+  </dispense>
+  <dispense id="RX-88055" date="2026-10-09" patient_id="P1008">
+    <items>
+      <item drug_code="PCM650" qty="9" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="10" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="11" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="4" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">122.25</total>
+  </dispense>
+  <dispense id="RX-88056" date="2026-10-11" patient_id="P1080">
+    <items>
+      <item drug_code="PCM650" qty="14" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="ATO10" qty="12" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">103.50</total>
+  </dispense>
+  <dispense id="RX-88057" date="2026-10-30" patient_id="P1035">
+    <items>
+      <item drug_code="AMX500" qty="6" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="13" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">116.50</total>
+  </dispense>
+  <dispense id="RX-88059" date="2026-10-19" patient_id="P1158">
+    <items>
+      <item drug_code="AMX500" qty="2" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">33.00</total>
+  </dispense>
+  <dispense id="RX-88060" date="2026-10-12" patient_id="P1121">
+    <items>
+      <item drug_code="PCM650" qty="13" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="15" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="7" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">117.75</total>
+  </dispense>
+  <dispense id="RX-88061" date="2026-10-03" patient_id="P1052">
+    <items>
+      <item drug_code="MET500" qty="7" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="10" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="ATO10" qty="7" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">103.00</total>
+  </dispense>
+  <dispense id="RX-88062" date="2026-10-17" patient_id="P1147">
+    <items>
+      <item drug_code="AMX500" qty="7" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="11" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">106.50</total>
+  </dispense>
+  <dispense id="RX-88063" date="2026-10-10" patient_id="P1078">
+    <items>
+      <item drug_code="ATO10" qty="9" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">114.00</total>
+  </dispense>
+  <dispense id="RX-88064" date="2026-10-29" patient_id="P1047">
+    <items>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="12" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="AMX500" qty="15" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">187.50</total>
+  </dispense>
+  <dispense id="RX-88065" date="2026-10-04" patient_id="P1042">
+    <items>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="7" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">134.50</total>
+  </dispense>
+  <dispense id="RX-88066" date="2026-10-19" patient_id="P6175">
+    <items>
+      <item drug_code="AMX500" qty="5" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="13" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">94.00</total>
+  </dispense>
+  <dispense id="RX-88067" date="2026-10-05" patient_id="P6186">
+    <items>
+      <item drug_code="MET500" qty="8" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">44.00</total>
+  </dispense>
+  <dispense id="RX-88068" date="2026-10-16" patient_id="P6006">
+    <items>
+      <item drug_code="MET500" qty="4" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">92.50</total>
+  </dispense>
+  <dispense id="RX-88069" date="2026-10-05" patient_id="P6669">
+    <items>
+      <item drug_code="AMX500" qty="7" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">104.50</total>
+  </dispense>
+  <dispense id="RX-88070" date="2026-10-06" patient_id="P6587">
+    <items>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">58.50</total>
+  </dispense>
+  <dispense id="RX-88071" date="2026-10-25" patient_id="P6389">
+    <items>
+      <item drug_code="MET500" qty="12" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="6" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">120.00</total>
+  </dispense>
+  <dispense id="RX-88072" date="2026-10-24" patient_id="P6060">
+    <items>
+      <item drug_code="CTZ10" qty="9" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="8" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="11" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">167.50</total>
+  </dispense>
+  <dispense id="RX-88073" date="2026-10-23" patient_id="P6905">
+    <items>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">36.00</total>
+  </dispense>
+  <dispense id="RX-88074" date="2026-10-20" patient_id="P6869">
+    <items>
+      <item drug_code="CTZ10" qty="11" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="PCM650" qty="5" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="2" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">53.25</total>
+  </dispense>
+  <dispense id="RX-88075" date="2026-10-04" patient_id="P6332">
+    <items>
+      <item drug_code="ATO10" qty="14" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="11" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="8" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="11" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="PCM650" qty="3" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">217.25</total>
+  </dispense>
+  <dispense id="RX-88076" date="2026-10-15" patient_id="P6550">
+    <items>
+      <item drug_code="CTZ10" qty="10" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="13" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="13" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="AMX500" qty="3" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="PCM650" qty="1" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">195.25</total>
+  </dispense>
+  <dispense id="RX-88077" date="2026-10-19" patient_id="P6548">
+    <items>
+      <item drug_code="AMX500" qty="5" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="MET500" qty="6" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="5" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">120.75</total>
+  </dispense>
+  <dispense id="RX-88078" date="2026-10-30" patient_id="P6039">
+    <items>
+      <item drug_code="ATO10" qty="15" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="14" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="13" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="13" unit_price="5.50">Metformin 500mg</item>
+    </items>
+    <total currency="INR">251.50</total>
+  </dispense>
+  <dispense id="RX-88079" date="2026-10-05" patient_id="P6961">
+    <items>
+      <item drug_code="AMX500" qty="14" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="2" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">75.00</total>
+  </dispense>
+  <dispense id="RX-88080" date="2026-10-01" patient_id="P6675">
+    <items>
+      <item drug_code="CTZ10" qty="4" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="PCM650" qty="9" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">32.25</total>
+  </dispense>
+  <dispense id="RX-88081" date="2026-10-06" patient_id="P6121">
+    <items>
+      <item drug_code="ATO10" qty="5" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="12" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="10" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="2" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="CTZ10" qty="15" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">188.50</total>
+  </dispense>
+  <dispense id="RX-88082" date="2026-10-29" patient_id="P6134">
+    <items>
+      <item drug_code="AMX500" qty="7" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">31.50</total>
+  </dispense>
+  <dispense id="RX-88083" date="2026-10-27" patient_id="P6913">
+    <items>
+      <item drug_code="CTZ10" qty="13" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="15" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">129.00</total>
+  </dispense>
+  <dispense id="RX-88084" date="2026-10-26" patient_id="P6135">
+    <items>
+      <item drug_code="MET500" qty="4" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="15" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="AMX500" qty="15" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">179.50</total>
+  </dispense>
+  <dispense id="RX-88085" date="2026-10-26" patient_id="P6940">
+    <items>
+      <item drug_code="AMX500" qty="8" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">36.00</total>
+  </dispense>
+  <dispense id="RX-88086" date="2026-10-25" patient_id="P6867">
+    <items>
+      <item drug_code="AMX500" qty="9" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="13" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="ATO10" qty="7" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="4" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">187.00</total>
+  </dispense>
+  <dispense id="RX-88087" date="2026-10-07" patient_id="P6394">
+    <items>
+      <item drug_code="CTZ10" qty="2" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="PCM650" qty="8" unit_price="2.25">Paracetamol 650mg</item>
+      <item drug_code="AMX500" qty="2" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="ATO10" qty="3" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">51.00</total>
+  </dispense>
+  <dispense id="RX-88088" date="2026-10-27" patient_id="P6834">
+    <items>
+      <item drug_code="AMX500" qty="4" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">18.00</total>
+  </dispense>
+  <dispense id="RX-88089" date="2026-10-26" patient_id="P6925">
+    <items>
+      <item drug_code="MET500" qty="7" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="8" unit_price="3.00">Cetirizine 10mg</item>
+    </items>
+    <total currency="INR">62.50</total>
+  </dispense>
+  <dispense id="RX-88090" date="2026-10-26" patient_id="P6325">
+    <items>
+      <item drug_code="ATO10" qty="1" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">6.00</total>
+  </dispense>
+  <dispense id="RX-88091" date="2026-10-10" patient_id="P6868">
+    <items>
+      <item drug_code="ATO10" qty="14" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">84.00</total>
+  </dispense>
+  <dispense id="RX-88092" date="2026-10-08" patient_id="P6289">
+    <items>
+      <item drug_code="MET500" qty="7" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="ATO10" qty="11" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="PCM650" qty="3" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">111.25</total>
+  </dispense>
+  <dispense id="RX-88093" date="2026-10-14" patient_id="P6947">
+    <items>
+      <item drug_code="ATO10" qty="12" unit_price="6.00">Atorvastatin 10mg</item>
+    </items>
+    <total currency="INR">72.00</total>
+  </dispense>
+  <dispense id="RX-88094" date="2026-10-03" patient_id="P6999">
+    <items>
+      <item drug_code="ATO10" qty="8" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="MET500" qty="9" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="CTZ10" qty="7" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="3" unit_price="4.50">Amoxicillin 500mg</item>
+    </items>
+    <total currency="INR">132.00</total>
+  </dispense>
+  <dispense id="RX-88095" date="2026-10-08" patient_id="P6511">
+    <items>
+      <item drug_code="ATO10" qty="12" unit_price="6.00">Atorvastatin 10mg</item>
+      <item drug_code="CTZ10" qty="10" unit_price="3.00">Cetirizine 10mg</item>
+      <item drug_code="AMX500" qty="12" unit_price="4.50">Amoxicillin 500mg</item>
+      <item drug_code="MET500" qty="12" unit_price="5.50">Metformin 500mg</item>
+      <item drug_code="PCM650" qty="14" unit_price="2.25">Paracetamol 650mg</item>
+    </items>
+    <total currency="INR">253.50</total>
+  </dispense>
+</pharmacy_dispensing>

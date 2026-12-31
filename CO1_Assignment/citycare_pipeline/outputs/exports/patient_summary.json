@@ -1,0 +1,3532 @@
+[
+  {
+    "patient_id": "P1002",
+    "full_name": "Vikram Reddy",
+    "gender": "F",
+    "date_of_birth": "1989-06-12",
+    "phone": "9889089901",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 1,
+        "department_id": 2,
+        "visit_date": "2026-10-28",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 147,
+        "department_id": 1,
+        "visit_date": "2026-10-30",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1003",
+    "full_name": "Priya Reddy",
+    "gender": "F",
+    "date_of_birth": "1985-10-09",
+    "phone": "9830232642",
+    "registered_on": "2026-10-01",
+    "visits": [
+      {
+        "visit_id": 160,
+        "department_id": 1,
+        "visit_date": "2026-10-01",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1004",
+    "full_name": "Sneha Reddy",
+    "gender": "M",
+    "date_of_birth": "1994-08-31",
+    "phone": "9820709497",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 2,
+        "department_id": 4,
+        "visit_date": "2026-10-28",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0006",
+        "collected_at": "2026-10-19",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0056",
+        "collected_at": "2026-10-04",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88032",
+        "dispensed_on": "2026-10-09",
+        "total_amount": 93
+      }
+    ]
+  },
+  {
+    "patient_id": "P1005",
+    "full_name": "Priya Rao",
+    "gender": "F",
+    "date_of_birth": "1994-01-26",
+    "phone": "9832969840",
+    "registered_on": "2026-10-08",
+    "visits": [
+      {
+        "visit_id": 3,
+        "department_id": 4,
+        "visit_date": "2026-10-08",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0063",
+        "collected_at": "2026-10-21",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1006",
+    "full_name": "Kavya Kumar",
+    "gender": "M",
+    "date_of_birth": "2001-02-10",
+    "phone": "9818883684",
+    "registered_on": "2026-10-19",
+    "visits": [
+      {
+        "visit_id": 4,
+        "department_id": 2,
+        "visit_date": "2026-10-19",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1007",
+    "full_name": "Mohammed Reddy",
+    "gender": "M",
+    "date_of_birth": "1976-10-14",
+    "phone": "9888320463",
+    "registered_on": "2026-10-08",
+    "visits": [
+      {
+        "visit_id": 5,
+        "department_id": 5,
+        "visit_date": "2026-10-08",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0014",
+        "collected_at": "2026-10-28",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1008",
+    "full_name": "Mohammed Iyer",
+    "gender": "F",
+    "date_of_birth": "1982-02-13",
+    "phone": "9881016525",
+    "registered_on": "2026-10-18",
+    "visits": [
+      {
+        "visit_id": 6,
+        "department_id": 1,
+        "visit_date": "2026-10-18",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88055",
+        "dispensed_on": "2026-10-09",
+        "total_amount": 122.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1009",
+    "full_name": "Sneha Nair",
+    "gender": "F",
+    "date_of_birth": "1985-05-09",
+    "phone": "9845351479",
+    "registered_on": "2026-10-25",
+    "visits": [
+      {
+        "visit_id": 7,
+        "department_id": 5,
+        "visit_date": "2026-10-25",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1010",
+    "full_name": "Mohammed Sharma",
+    "gender": "M",
+    "date_of_birth": "1999-12-06",
+    "phone": "9890388981",
+    "registered_on": "2026-10-01",
+    "visits": [
+      {
+        "visit_id": 8,
+        "department_id": 3,
+        "visit_date": "2026-10-01",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0011",
+        "collected_at": "2026-10-17",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1011",
+    "full_name": "Kavya Menon",
+    "gender": "M",
+    "date_of_birth": "1999-02-13",
+    "phone": "9827232410",
+    "registered_on": "2026-10-18",
+    "visits": [
+      {
+        "visit_id": 9,
+        "department_id": 3,
+        "visit_date": "2026-10-18",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0007",
+        "collected_at": "2026-10-18",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1012",
+    "full_name": "Vikram Reddy",
+    "gender": "F",
+    "date_of_birth": "1995-02-17",
+    "phone": "9879467853",
+    "registered_on": "2026-10-08",
+    "visits": [
+      {
+        "visit_id": 10,
+        "department_id": 1,
+        "visit_date": "2026-10-08",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1013",
+    "full_name": "Priya Kumar",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9841944441",
+    "registered_on": "2026-10-16",
+    "visits": [
+      {
+        "visit_id": 11,
+        "department_id": 5,
+        "visit_date": "2026-10-16",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88028",
+        "dispensed_on": "2026-10-01",
+        "total_amount": 14.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1015",
+    "full_name": "Karthik Irfan",
+    "gender": "F",
+    "date_of_birth": "1976-03-16",
+    "phone": null,
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 12,
+        "department_id": 1,
+        "visit_date": "2026-10-21",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1016",
+    "full_name": "Meera Reddy",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9862401521",
+    "registered_on": "2026-10-26",
+    "visits": [
+      {
+        "visit_id": 13,
+        "department_id": 3,
+        "visit_date": "2026-10-26",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88039",
+        "dispensed_on": "2026-10-24",
+        "total_amount": 30
+      }
+    ]
+  },
+  {
+    "patient_id": "P1017",
+    "full_name": "Karthik Reddy",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": null,
+    "registered_on": "2026-10-19",
+    "visits": [
+      {
+        "visit_id": 14,
+        "department_id": 5,
+        "visit_date": "2026-10-19",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0008",
+        "collected_at": "2026-10-24",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1018",
+    "full_name": "Vikram Nair",
+    "gender": "M",
+    "date_of_birth": "1991-09-11",
+    "phone": "9841568532",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 15,
+        "department_id": 2,
+        "visit_date": "2026-10-29",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88037",
+        "dispensed_on": "2026-10-05",
+        "total_amount": 73
+      }
+    ]
+  },
+  {
+    "patient_id": "P1019",
+    "full_name": "Suresh Sharma",
+    "gender": "F",
+    "date_of_birth": "1995-01-16",
+    "phone": "9863121477",
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 16,
+        "department_id": 4,
+        "visit_date": "2026-10-21",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1020",
+    "full_name": "Vikram Reddy",
+    "gender": "M",
+    "date_of_birth": "1970-12-11",
+    "phone": "9842787299",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 17,
+        "department_id": 5,
+        "visit_date": "2026-10-06",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1021",
+    "full_name": "Kavya Rao",
+    "gender": "M",
+    "date_of_birth": "1971-01-10",
+    "phone": "9824366125",
+    "registered_on": "2026-10-05",
+    "visits": [
+      {
+        "visit_id": 18,
+        "department_id": 3,
+        "visit_date": "2026-10-05",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88021",
+        "dispensed_on": "2026-10-13",
+        "total_amount": 142.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1022",
+    "full_name": "Kavya Rao",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9866851377",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 19,
+        "department_id": 3,
+        "visit_date": "2026-10-02",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1024",
+    "full_name": "Priya Reddy",
+    "gender": "M",
+    "date_of_birth": "1999-12-30",
+    "phone": "9864543049",
+    "registered_on": "2026-10-24",
+    "visits": [
+      {
+        "visit_id": 154,
+        "department_id": 5,
+        "visit_date": "2026-10-18",
+        "fee_amount": 1200.5
+      },
+      {
+        "visit_id": 149,
+        "department_id": 5,
+        "visit_date": "2026-10-19",
+        "fee_amount": 600
+      },
+      {
+        "visit_id": 20,
+        "department_id": 2,
+        "visit_date": "2026-10-24",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88006",
+        "dispensed_on": "2026-10-16",
+        "total_amount": 12
+      }
+    ]
+  },
+  {
+    "patient_id": "P1025",
+    "full_name": "Lakshmi Sharma",
+    "gender": "F",
+    "date_of_birth": "2000-12-26",
+    "phone": "9824508349",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 21,
+        "department_id": 2,
+        "visit_date": "2026-10-02",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88044",
+        "dispensed_on": "2026-10-12",
+        "total_amount": 79.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1026",
+    "full_name": "Rahul Reddy",
+    "gender": "F",
+    "date_of_birth": "1973-08-31",
+    "phone": "9819317495",
+    "registered_on": "2026-10-09",
+    "visits": [
+      {
+        "visit_id": 152,
+        "department_id": 4,
+        "visit_date": "2026-10-09",
+        "fee_amount": null
+      },
+      {
+        "visit_id": 22,
+        "department_id": 5,
+        "visit_date": "2026-10-09",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88016",
+        "dispensed_on": "2026-10-26",
+        "total_amount": 108
+      }
+    ]
+  },
+  {
+    "patient_id": "P1027",
+    "full_name": "Anitha Rao",
+    "gender": "M",
+    "date_of_birth": "1966-09-19",
+    "phone": "9856397338",
+    "registered_on": "2026-10-11",
+    "visits": [
+      {
+        "visit_id": 23,
+        "department_id": 5,
+        "visit_date": "2026-10-11",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0003",
+        "collected_at": "2026-10-14",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1028",
+    "full_name": "Ravi Iyer",
+    "gender": "M",
+    "date_of_birth": "2001-03-06",
+    "phone": "9836445607",
+    "registered_on": "2026-10-03",
+    "visits": [
+      {
+        "visit_id": 24,
+        "department_id": 5,
+        "visit_date": "2026-10-03",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88034",
+        "dispensed_on": "2026-10-08",
+        "total_amount": 114
+      }
+    ]
+  },
+  {
+    "patient_id": "P1029",
+    "full_name": "Suresh Iyer",
+    "gender": "F",
+    "date_of_birth": "1978-04-07",
+    "phone": "9866431351",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 25,
+        "department_id": 5,
+        "visit_date": "2026-10-13",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1030",
+    "full_name": "Karthik Rao",
+    "gender": "U",
+    "date_of_birth": "1991-01-07",
+    "phone": "9872409658",
+    "registered_on": "2026-10-22",
+    "visits": [
+      {
+        "visit_id": 26,
+        "department_id": 5,
+        "visit_date": "2026-10-22",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1031",
+    "full_name": "Suresh Reddy",
+    "gender": "M",
+    "date_of_birth": "1975-01-29",
+    "phone": "9816202700",
+    "registered_on": "2026-10-16",
+    "visits": [
+      {
+        "visit_id": 27,
+        "department_id": 1,
+        "visit_date": "2026-10-16",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1032",
+    "full_name": "Arjun Menon",
+    "gender": "F",
+    "date_of_birth": "1994-06-06",
+    "phone": "9824305904",
+    "registered_on": "2026-10-08",
+    "visits": [
+      {
+        "visit_id": 28,
+        "department_id": 5,
+        "visit_date": "2026-10-08",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1033",
+    "full_name": "Suresh Menon",
+    "gender": "M",
+    "date_of_birth": "1990-01-27",
+    "phone": "9869401199",
+    "registered_on": "2026-10-24",
+    "visits": [
+      {
+        "visit_id": 29,
+        "department_id": 4,
+        "visit_date": "2026-10-24",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1035",
+    "full_name": "Arjun Reddy",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9864707061",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 30,
+        "department_id": 1,
+        "visit_date": "2026-10-15",
+        "fee_amount": null
+      },
+      {
+        "visit_id": 156,
+        "department_id": 2,
+        "visit_date": "2026-10-28",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0016",
+        "collected_at": "2026-10-09",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88057",
+        "dispensed_on": "2026-10-30",
+        "total_amount": 116.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1036",
+    "full_name": "Divya Kumar",
+    "gender": "U",
+    "date_of_birth": "1990-10-29",
+    "phone": "9857212267",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 166,
+        "department_id": 4,
+        "visit_date": "2026-10-06",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 155,
+        "department_id": 5,
+        "visit_date": "2026-10-08",
+        "fee_amount": 1200.5
+      },
+      {
+        "visit_id": 31,
+        "department_id": 5,
+        "visit_date": "2026-10-13",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0009",
+        "collected_at": "2026-10-16",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0020",
+        "collected_at": "2026-10-27",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0046",
+        "collected_at": "2026-10-22",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0057",
+        "collected_at": "2026-10-26",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88005",
+        "dispensed_on": "2026-10-22",
+        "total_amount": 148.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1037",
+    "full_name": "Meera Reddy",
+    "gender": "F",
+    "date_of_birth": "1966-04-21",
+    "phone": "9864266464",
+    "registered_on": "2026-10-27",
+    "visits": [
+      {
+        "visit_id": 161,
+        "department_id": 1,
+        "visit_date": "2026-10-15",
+        "fee_amount": 500
+      },
+      {
+        "visit_id": 32,
+        "department_id": 2,
+        "visit_date": "2026-10-27",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1038",
+    "full_name": "Mohammed Iyer",
+    "gender": "U",
+    "date_of_birth": null,
+    "phone": "9860882459",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 33,
+        "department_id": 3,
+        "visit_date": "2026-10-15",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0037",
+        "collected_at": "2026-10-04",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1039",
+    "full_name": "Kavya Iyer",
+    "gender": "M",
+    "date_of_birth": "1986-02-05",
+    "phone": "9816990811",
+    "registered_on": "2026-10-12",
+    "visits": [
+      {
+        "visit_id": 34,
+        "department_id": 1,
+        "visit_date": "2026-10-12",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1040",
+    "full_name": "Priya Kumar",
+    "gender": "F",
+    "date_of_birth": "1970-08-31",
+    "phone": "9885694715",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 35,
+        "department_id": 3,
+        "visit_date": "2026-10-15",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88013",
+        "dispensed_on": "2026-10-04",
+        "total_amount": 249
+      }
+    ]
+  },
+  {
+    "patient_id": "P1041",
+    "full_name": "Karthik Kumar",
+    "gender": "M",
+    "date_of_birth": "1995-05-21",
+    "phone": null,
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 36,
+        "department_id": 1,
+        "visit_date": "2026-10-23",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1042",
+    "full_name": "Rahul Kumar",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9896911784",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 37,
+        "department_id": 4,
+        "visit_date": "2026-10-28",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88065",
+        "dispensed_on": "2026-10-04",
+        "total_amount": 134.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1043",
+    "full_name": "Arjun Irfan",
+    "gender": "F",
+    "date_of_birth": "1977-02-12",
+    "phone": "9882232344",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 38,
+        "department_id": 5,
+        "visit_date": "2026-10-15",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0058",
+        "collected_at": "2026-10-20",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1044",
+    "full_name": "Meera Reddy",
+    "gender": "M",
+    "date_of_birth": "1992-05-18",
+    "phone": "9876344695",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 39,
+        "department_id": 2,
+        "visit_date": "2026-10-06",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0047",
+        "collected_at": "2026-10-11",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88008",
+        "dispensed_on": "2026-10-12",
+        "total_amount": 91.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1045",
+    "full_name": "Divya Rao",
+    "gender": "M",
+    "date_of_birth": "1973-07-28",
+    "phone": "9864549859",
+    "registered_on": "2026-10-25",
+    "visits": [
+      {
+        "visit_id": 40,
+        "department_id": 4,
+        "visit_date": "2026-10-25",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0022",
+        "collected_at": "2026-10-05",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1046",
+    "full_name": "Anitha Rao",
+    "gender": "F",
+    "date_of_birth": "1975-12-01",
+    "phone": "9859529086",
+    "registered_on": "2026-10-17",
+    "visits": [
+      {
+        "visit_id": 41,
+        "department_id": 4,
+        "visit_date": "2026-10-17",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0050",
+        "collected_at": "2026-10-25",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88041",
+        "dispensed_on": "2026-10-18",
+        "total_amount": 150.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1047",
+    "full_name": "Meera Rao",
+    "gender": "F",
+    "date_of_birth": "1970-05-31",
+    "phone": "9881922443",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 42,
+        "department_id": 2,
+        "visit_date": "2026-10-23",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88064",
+        "dispensed_on": "2026-10-29",
+        "total_amount": 187.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1048",
+    "full_name": "Rahul Rao",
+    "gender": "U",
+    "date_of_birth": "1973-09-16",
+    "phone": "9834084236",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 43,
+        "department_id": 2,
+        "visit_date": "2026-10-23",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1049",
+    "full_name": "Divya Kumar",
+    "gender": "M",
+    "date_of_birth": "1986-01-21",
+    "phone": "9834744872",
+    "registered_on": "2026-10-09",
+    "visits": [
+      {
+        "visit_id": 44,
+        "department_id": 1,
+        "visit_date": "2026-10-09",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0041",
+        "collected_at": "2026-10-23",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0053",
+        "collected_at": "2026-10-01",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88003",
+        "dispensed_on": "2026-10-24",
+        "total_amount": 184.5
+      },
+      {
+        "rx_id": "RX-88035",
+        "dispensed_on": "2026-10-18",
+        "total_amount": 105.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1050",
+    "full_name": "Suresh Kumar",
+    "gender": "U",
+    "date_of_birth": null,
+    "phone": "9843311626",
+    "registered_on": "2026-10-25",
+    "visits": [
+      {
+        "visit_id": 45,
+        "department_id": 5,
+        "visit_date": "2026-10-25",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1051",
+    "full_name": "Arjun Menon",
+    "gender": "M",
+    "date_of_birth": "1991-05-27",
+    "phone": null,
+    "registered_on": "2026-10-24",
+    "visits": [
+      {
+        "visit_id": 46,
+        "department_id": 2,
+        "visit_date": "2026-10-24",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0021",
+        "collected_at": "2026-10-16",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1053",
+    "full_name": "Suresh Reddy",
+    "gender": "M",
+    "date_of_birth": "1975-02-01",
+    "phone": null,
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 47,
+        "department_id": 5,
+        "visit_date": "2026-10-06",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1054",
+    "full_name": "Meera Rao",
+    "gender": "M",
+    "date_of_birth": "1987-06-14",
+    "phone": "9820796722",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 170,
+        "department_id": 1,
+        "visit_date": "2026-10-27",
+        "fee_amount": 1500
+      },
+      {
+        "visit_id": 48,
+        "department_id": 3,
+        "visit_date": "2026-10-29",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0018",
+        "collected_at": "2026-10-13",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0030",
+        "collected_at": "2026-10-27",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1055",
+    "full_name": "Suresh Kumar",
+    "gender": "F",
+    "date_of_birth": "2001-11-06",
+    "phone": "9833513701",
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 49,
+        "department_id": 3,
+        "visit_date": "2026-10-21",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0002",
+        "collected_at": "2026-10-16",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1056",
+    "full_name": "Meera Nair",
+    "gender": "F",
+    "date_of_birth": "1979-12-14",
+    "phone": "9831585546",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 50,
+        "department_id": 3,
+        "visit_date": "2026-10-23",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0004",
+        "collected_at": "2026-10-08",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1057",
+    "full_name": "Karthik Reddy",
+    "gender": "F",
+    "date_of_birth": "2000-01-09",
+    "phone": "9876479831",
+    "registered_on": "2026-10-04",
+    "visits": [
+      {
+        "visit_id": 168,
+        "department_id": 1,
+        "visit_date": "2026-10-04",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0025",
+        "collected_at": "2026-10-07",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88011",
+        "dispensed_on": "2026-10-08",
+        "total_amount": 146.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1059",
+    "full_name": "Karthik Kumar",
+    "gender": "M",
+    "date_of_birth": "1975-01-30",
+    "phone": "9825766039",
+    "registered_on": "2026-10-05",
+    "visits": [
+      {
+        "visit_id": 51,
+        "department_id": 3,
+        "visit_date": "2026-10-05",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88022",
+        "dispensed_on": "2026-10-10",
+        "total_amount": 13.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1060",
+    "full_name": "Meera Reddy",
+    "gender": "F",
+    "date_of_birth": "1982-03-17",
+    "phone": "9878214937",
+    "registered_on": "2026-10-05",
+    "visits": [
+      {
+        "visit_id": 52,
+        "department_id": 3,
+        "visit_date": "2026-10-05",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1061",
+    "full_name": "Vikram Rao",
+    "gender": "M",
+    "date_of_birth": "1997-07-27",
+    "phone": "9887835998",
+    "registered_on": "2026-10-16",
+    "visits": [
+      {
+        "visit_id": 53,
+        "department_id": 4,
+        "visit_date": "2026-10-16",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0015",
+        "collected_at": "2026-10-15",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1062",
+    "full_name": "Vikram Iyer",
+    "gender": "M",
+    "date_of_birth": "1973-06-18",
+    "phone": "9841348220",
+    "registered_on": "2026-10-14",
+    "visits": [
+      {
+        "visit_id": 148,
+        "department_id": 3,
+        "visit_date": "2026-10-08",
+        "fee_amount": 500
+      },
+      {
+        "visit_id": 54,
+        "department_id": 3,
+        "visit_date": "2026-10-14",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1063",
+    "full_name": "Rahul Irfan",
+    "gender": "M",
+    "date_of_birth": "1970-08-31",
+    "phone": "9854559574",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 55,
+        "department_id": 1,
+        "visit_date": "2026-10-28",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1064",
+    "full_name": "Sneha Rao",
+    "gender": "M",
+    "date_of_birth": "1996-01-28",
+    "phone": "9854099326",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 56,
+        "department_id": 4,
+        "visit_date": "2026-10-28",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1065",
+    "full_name": "Anitha Reddy",
+    "gender": "M",
+    "date_of_birth": "1975-03-17",
+    "phone": "9823212812",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 57,
+        "department_id": 4,
+        "visit_date": "2026-10-23",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88030",
+        "dispensed_on": "2026-10-27",
+        "total_amount": 120.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1066",
+    "full_name": "Rahul Kumar",
+    "gender": "M",
+    "date_of_birth": "1984-04-27",
+    "phone": "9865304649",
+    "registered_on": "2026-10-26",
+    "visits": [
+      {
+        "visit_id": 58,
+        "department_id": 2,
+        "visit_date": "2026-10-26",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88018",
+        "dispensed_on": "2026-10-14",
+        "total_amount": 174.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1067",
+    "full_name": "Priya Menon",
+    "gender": "F",
+    "date_of_birth": "1975-06-02",
+    "phone": "9871682508",
+    "registered_on": "2026-10-01",
+    "visits": [
+      {
+        "visit_id": 59,
+        "department_id": 3,
+        "visit_date": "2026-10-01",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0019",
+        "collected_at": "2026-10-04",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88015",
+        "dispensed_on": "2026-10-09",
+        "total_amount": 187.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1068",
+    "full_name": "Sneha Rao",
+    "gender": "F",
+    "date_of_birth": "1995-12-20",
+    "phone": "9850550084",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 60,
+        "department_id": 1,
+        "visit_date": "2026-10-13",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1069",
+    "full_name": "Karthik Iyer",
+    "gender": "M",
+    "date_of_birth": "1990-05-22",
+    "phone": "9876669607",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 61,
+        "department_id": 2,
+        "visit_date": "2026-10-29",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0040",
+        "collected_at": "2026-10-24",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88012",
+        "dispensed_on": "2026-10-24",
+        "total_amount": 51
+      }
+    ]
+  },
+  {
+    "patient_id": "P1070",
+    "full_name": "Divya Rao",
+    "gender": "F",
+    "date_of_birth": "1999-06-06",
+    "phone": "9894216001",
+    "registered_on": "2026-10-10",
+    "visits": [
+      {
+        "visit_id": 62,
+        "department_id": 1,
+        "visit_date": "2026-10-10",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88027",
+        "dispensed_on": "2026-10-24",
+        "total_amount": 98.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1071",
+    "full_name": "Sneha Iyer",
+    "gender": "F",
+    "date_of_birth": "2000-04-13",
+    "phone": "9859104566",
+    "registered_on": "2026-10-30",
+    "visits": [
+      {
+        "visit_id": 63,
+        "department_id": 2,
+        "visit_date": "2026-10-30",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1074",
+    "full_name": "Priya Nair",
+    "gender": "F",
+    "date_of_birth": "1996-06-13",
+    "phone": "9825659979",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 64,
+        "department_id": 4,
+        "visit_date": "2026-10-02",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88025",
+        "dispensed_on": "2026-10-01",
+        "total_amount": 59.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1075",
+    "full_name": "Meera Sharma",
+    "gender": "F",
+    "date_of_birth": "1996-03-30",
+    "phone": "9830739712",
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 65,
+        "department_id": 4,
+        "visit_date": "2026-10-21",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88020",
+        "dispensed_on": "2026-10-20",
+        "total_amount": 32.5
+      },
+      {
+        "rx_id": "RX-88047",
+        "dispensed_on": "2026-10-05",
+        "total_amount": 113.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1076",
+    "full_name": "Priya Menon",
+    "gender": "F",
+    "date_of_birth": "1981-04-09",
+    "phone": "9859302863",
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 66,
+        "department_id": 1,
+        "visit_date": "2026-10-21",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1077",
+    "full_name": "Priya Iyer",
+    "gender": "M",
+    "date_of_birth": "1979-11-19",
+    "phone": "9828783850",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 151,
+        "department_id": 5,
+        "visit_date": "2026-10-23",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1078",
+    "full_name": "Kavya Reddy",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9829419691",
+    "registered_on": "2026-10-18",
+    "visits": [
+      {
+        "visit_id": 67,
+        "department_id": 2,
+        "visit_date": "2026-10-18",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0045",
+        "collected_at": "2026-10-02",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88040",
+        "dispensed_on": "2026-10-07",
+        "total_amount": 84.5
+      },
+      {
+        "rx_id": "RX-88063",
+        "dispensed_on": "2026-10-10",
+        "total_amount": 114
+      }
+    ]
+  },
+  {
+    "patient_id": "P1079",
+    "full_name": "Rahul Reddy",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9866500369",
+    "registered_on": "2026-10-24",
+    "visits": [
+      {
+        "visit_id": 68,
+        "department_id": 4,
+        "visit_date": "2026-10-24",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0048",
+        "collected_at": "2026-10-22",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88054",
+        "dispensed_on": "2026-10-13",
+        "total_amount": 100.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1080",
+    "full_name": "Meera Reddy",
+    "gender": "M",
+    "date_of_birth": "1997-08-16",
+    "phone": "9896347724",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 69,
+        "department_id": 4,
+        "visit_date": "2026-10-02",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88056",
+        "dispensed_on": "2026-10-11",
+        "total_amount": 103.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1081",
+    "full_name": "Meera Nair",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9846912022",
+    "registered_on": "2026-10-19",
+    "visits": [
+      {
+        "visit_id": 70,
+        "department_id": 3,
+        "visit_date": "2026-10-19",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88017",
+        "dispensed_on": "2026-10-10",
+        "total_amount": 157.5
+      },
+      {
+        "rx_id": "RX-88053",
+        "dispensed_on": "2026-10-20",
+        "total_amount": 54
+      }
+    ]
+  },
+  {
+    "patient_id": "P1082",
+    "full_name": "Kavya Nair",
+    "gender": "F",
+    "date_of_birth": "1994-03-14",
+    "phone": "9838859907",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 71,
+        "department_id": 4,
+        "visit_date": "2026-10-29",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1083",
+    "full_name": "Anitha Sharma",
+    "gender": "F",
+    "date_of_birth": "1976-06-08",
+    "phone": null,
+    "registered_on": "2026-10-27",
+    "visits": [
+      {
+        "visit_id": 72,
+        "department_id": 1,
+        "visit_date": "2026-10-27",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0028",
+        "collected_at": "2026-10-23",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88031",
+        "dispensed_on": "2026-10-24",
+        "total_amount": 84
+      }
+    ]
+  },
+  {
+    "patient_id": "P1084",
+    "full_name": "Divya Sharma",
+    "gender": "F",
+    "date_of_birth": "1980-11-11",
+    "phone": "9816904975",
+    "registered_on": "2026-10-20",
+    "visits": [
+      {
+        "visit_id": 73,
+        "department_id": 3,
+        "visit_date": "2026-10-20",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0017",
+        "collected_at": "2026-10-11",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88045",
+        "dispensed_on": "2026-10-06",
+        "total_amount": 175.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1085",
+    "full_name": "Meera Reddy",
+    "gender": "M",
+    "date_of_birth": "2002-12-03",
+    "phone": "9847388792",
+    "registered_on": "2026-10-26",
+    "visits": [
+      {
+        "visit_id": 74,
+        "department_id": 5,
+        "visit_date": "2026-10-26",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1087",
+    "full_name": "Anitha Irfan",
+    "gender": "M",
+    "date_of_birth": "1969-02-12",
+    "phone": "9866348963",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 75,
+        "department_id": 3,
+        "visit_date": "2026-10-06",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88019",
+        "dispensed_on": "2026-10-20",
+        "total_amount": 13.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1088",
+    "full_name": "Ravi Irfan",
+    "gender": "M",
+    "date_of_birth": "1967-03-27",
+    "phone": "9898843907",
+    "registered_on": "2026-10-20",
+    "visits": [
+      {
+        "visit_id": 162,
+        "department_id": 2,
+        "visit_date": "2026-10-14",
+        "fee_amount": 600
+      },
+      {
+        "visit_id": 76,
+        "department_id": 4,
+        "visit_date": "2026-10-20",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88010",
+        "dispensed_on": "2026-10-26",
+        "total_amount": 124
+      }
+    ]
+  },
+  {
+    "patient_id": "P1089",
+    "full_name": "Anitha Rao",
+    "gender": "M",
+    "date_of_birth": "1986-10-30",
+    "phone": "9816095815",
+    "registered_on": "2026-10-20",
+    "visits": [
+      {
+        "visit_id": 77,
+        "department_id": 1,
+        "visit_date": "2026-10-20",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0043",
+        "collected_at": "2026-10-28",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1090",
+    "full_name": "Lakshmi Menon",
+    "gender": "F",
+    "date_of_birth": "1972-11-18",
+    "phone": "9840884937",
+    "registered_on": "2026-10-27",
+    "visits": [
+      {
+        "visit_id": 78,
+        "department_id": 1,
+        "visit_date": "2026-10-27",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1091",
+    "full_name": "Anitha Sharma",
+    "gender": "M",
+    "date_of_birth": "1983-02-22",
+    "phone": null,
+    "registered_on": "2026-10-11",
+    "visits": [
+      {
+        "visit_id": 79,
+        "department_id": 5,
+        "visit_date": "2026-10-11",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1093",
+    "full_name": "Rahul Sharma",
+    "gender": "U",
+    "date_of_birth": "1993-12-14",
+    "phone": "9829655410",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 80,
+        "department_id": 2,
+        "visit_date": "2026-10-06",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1094",
+    "full_name": "Suresh Menon",
+    "gender": "M",
+    "date_of_birth": "1999-02-01",
+    "phone": "9885764804",
+    "registered_on": "2026-10-20",
+    "visits": [
+      {
+        "visit_id": 81,
+        "department_id": 3,
+        "visit_date": "2026-10-20",
+        "fee_amount": null
+      },
+      {
+        "visit_id": 164,
+        "department_id": 5,
+        "visit_date": "2026-10-20",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0054",
+        "collected_at": "2026-10-22",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1095",
+    "full_name": "Karthik Rao",
+    "gender": "M",
+    "date_of_birth": "1987-10-05",
+    "phone": null,
+    "registered_on": "2026-10-12",
+    "visits": [
+      {
+        "visit_id": 82,
+        "department_id": 1,
+        "visit_date": "2026-10-12",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1096",
+    "full_name": "Arjun Menon",
+    "gender": "U",
+    "date_of_birth": "1998-02-23",
+    "phone": "9886726461",
+    "registered_on": "2026-10-11",
+    "visits": [
+      {
+        "visit_id": 83,
+        "department_id": 4,
+        "visit_date": "2026-10-11",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0001",
+        "collected_at": "2026-10-14",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1097",
+    "full_name": "Kavya Sharma",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9868754920",
+    "registered_on": "2026-10-17",
+    "visits": [
+      {
+        "visit_id": 84,
+        "department_id": 5,
+        "visit_date": "2026-10-17",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0032",
+        "collected_at": "2026-10-01",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1098",
+    "full_name": "Rahul Sharma",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9822684373",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 85,
+        "department_id": 3,
+        "visit_date": "2026-10-13",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1099",
+    "full_name": "Divya Irfan",
+    "gender": "M",
+    "date_of_birth": "1994-06-06",
+    "phone": "9821370793",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 86,
+        "department_id": 2,
+        "visit_date": "2026-10-13",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0052",
+        "collected_at": "2026-10-05",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88007",
+        "dispensed_on": "2026-10-13",
+        "total_amount": 115.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1100",
+    "full_name": "Mohammed Rao",
+    "gender": "F",
+    "date_of_birth": "1980-04-30",
+    "phone": "9828463709",
+    "registered_on": "2026-10-10",
+    "visits": [
+      {
+        "visit_id": 87,
+        "department_id": 5,
+        "visit_date": "2026-10-10",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0024",
+        "collected_at": "2026-10-09",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1101",
+    "full_name": "Rahul Irfan",
+    "gender": "F",
+    "date_of_birth": "1972-04-12",
+    "phone": "9893851247",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 88,
+        "department_id": 1,
+        "visit_date": "2026-10-06",
+        "fee_amount": null
+      },
+      {
+        "visit_id": 172,
+        "department_id": 3,
+        "visit_date": "2026-10-24",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1102",
+    "full_name": "Rahul Menon",
+    "gender": "F",
+    "date_of_birth": "1978-11-19",
+    "phone": "9836040410",
+    "registered_on": "2026-10-19",
+    "visits": [
+      {
+        "visit_id": 89,
+        "department_id": 4,
+        "visit_date": "2026-10-19",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88004",
+        "dispensed_on": "2026-10-14",
+        "total_amount": 70
+      },
+      {
+        "rx_id": "RX-88026",
+        "dispensed_on": "2026-10-23",
+        "total_amount": 61.5
+      },
+      {
+        "rx_id": "RX-88048",
+        "dispensed_on": "2026-10-07",
+        "total_amount": 91.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1103",
+    "full_name": "Mohammed Reddy",
+    "gender": "F",
+    "date_of_birth": "1976-03-20",
+    "phone": "9859823245",
+    "registered_on": "2026-10-04",
+    "visits": [
+      {
+        "visit_id": 90,
+        "department_id": 1,
+        "visit_date": "2026-10-04",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1104",
+    "full_name": "Vikram Irfan",
+    "gender": "M",
+    "date_of_birth": "1974-12-17",
+    "phone": "9813579612",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 91,
+        "department_id": 3,
+        "visit_date": "2026-10-13",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1105",
+    "full_name": "Sneha Nair",
+    "gender": "F",
+    "date_of_birth": "1980-01-16",
+    "phone": "9848504300",
+    "registered_on": "2026-10-16",
+    "visits": [
+      {
+        "visit_id": 92,
+        "department_id": 4,
+        "visit_date": "2026-10-16",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1106",
+    "full_name": "Priya Irfan",
+    "gender": "F",
+    "date_of_birth": "1992-04-24",
+    "phone": "9848668339",
+    "registered_on": "2026-10-04",
+    "visits": [
+      {
+        "visit_id": 93,
+        "department_id": 2,
+        "visit_date": "2026-10-04",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88049",
+        "dispensed_on": "2026-10-12",
+        "total_amount": 151.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1107",
+    "full_name": "Kavya Menon",
+    "gender": "M",
+    "date_of_birth": "1993-05-07",
+    "phone": "9829270557",
+    "registered_on": "2026-10-01",
+    "visits": [
+      {
+        "visit_id": 94,
+        "department_id": 3,
+        "visit_date": "2026-10-01",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1108",
+    "full_name": "Arjun Kumar",
+    "gender": "U",
+    "date_of_birth": "1986-02-02",
+    "phone": "9860103798",
+    "registered_on": "2026-10-01",
+    "visits": [
+      {
+        "visit_id": 95,
+        "department_id": 1,
+        "visit_date": "2026-10-01",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1109",
+    "full_name": "Kavya Sharma",
+    "gender": "F",
+    "date_of_birth": "1972-11-08",
+    "phone": "9874227366",
+    "registered_on": "2026-10-26",
+    "visits": [
+      {
+        "visit_id": 96,
+        "department_id": 1,
+        "visit_date": "2026-10-26",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1110",
+    "full_name": "Ravi Reddy",
+    "gender": "M",
+    "date_of_birth": "1978-11-29",
+    "phone": "9882884346",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 97,
+        "department_id": 3,
+        "visit_date": "2026-10-02",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1111",
+    "full_name": "Rahul Sharma",
+    "gender": "F",
+    "date_of_birth": "1998-05-06",
+    "phone": "9861894582",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 98,
+        "department_id": 4,
+        "visit_date": "2026-10-06",
+        "fee_amount": 1500
+      },
+      {
+        "visit_id": 163,
+        "department_id": 5,
+        "visit_date": "2026-10-23",
+        "fee_amount": 1500
+      },
+      {
+        "visit_id": 153,
+        "department_id": 4,
+        "visit_date": "2026-10-26",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88001",
+        "dispensed_on": "2026-10-12",
+        "total_amount": 105
+      }
+    ]
+  },
+  {
+    "patient_id": "P1112",
+    "full_name": "Vikram Irfan",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9898707076",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 99,
+        "department_id": 4,
+        "visit_date": "2026-10-15",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0033",
+        "collected_at": "2026-10-27",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88024",
+        "dispensed_on": "2026-10-21",
+        "total_amount": 118.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1113",
+    "full_name": "Lakshmi Sharma",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9895565484",
+    "registered_on": "2026-10-17",
+    "visits": [
+      {
+        "visit_id": 100,
+        "department_id": 1,
+        "visit_date": "2026-10-17",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0035",
+        "collected_at": "2026-10-14",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1114",
+    "full_name": "Anitha Reddy",
+    "gender": "M",
+    "date_of_birth": "1981-03-31",
+    "phone": "9814346684",
+    "registered_on": "2026-10-22",
+    "visits": [
+      {
+        "visit_id": 101,
+        "department_id": 3,
+        "visit_date": "2026-10-22",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1115",
+    "full_name": "Sneha Iyer",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9834970946",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 102,
+        "department_id": 1,
+        "visit_date": "2026-10-13",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88043",
+        "dispensed_on": "2026-10-01",
+        "total_amount": 205.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1116",
+    "full_name": "Divya Rao",
+    "gender": "F",
+    "date_of_birth": "1973-12-24",
+    "phone": "9819939096",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 103,
+        "department_id": 1,
+        "visit_date": "2026-10-29",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0065",
+        "collected_at": "2026-10-18",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1117",
+    "full_name": "Vikram Rao",
+    "gender": "U",
+    "date_of_birth": "1972-01-25",
+    "phone": "9878284040",
+    "registered_on": "2026-10-07",
+    "visits": [
+      {
+        "visit_id": 104,
+        "department_id": 2,
+        "visit_date": "2026-10-07",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0064",
+        "collected_at": "2026-10-20",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1118",
+    "full_name": "Sneha Menon",
+    "gender": "M",
+    "date_of_birth": "1970-10-28",
+    "phone": "9818824561",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 105,
+        "department_id": 5,
+        "visit_date": "2026-10-23",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1119",
+    "full_name": "Sneha Nair",
+    "gender": "F",
+    "date_of_birth": "1988-03-17",
+    "phone": "9883994695",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 106,
+        "department_id": 4,
+        "visit_date": "2026-10-06",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0042",
+        "collected_at": "2026-10-28",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1120",
+    "full_name": "Karthik Irfan",
+    "gender": "F",
+    "date_of_birth": "1975-02-12",
+    "phone": "9879645282",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 107,
+        "department_id": 3,
+        "visit_date": "2026-10-28",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1121",
+    "full_name": "Karthik Nair",
+    "gender": "F",
+    "date_of_birth": "1991-07-20",
+    "phone": "9898413629",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 108,
+        "department_id": 3,
+        "visit_date": "2026-10-29",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88051",
+        "dispensed_on": "2026-10-07",
+        "total_amount": 164.25
+      },
+      {
+        "rx_id": "RX-88060",
+        "dispensed_on": "2026-10-12",
+        "total_amount": 117.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1122",
+    "full_name": "Suresh Rao",
+    "gender": "F",
+    "date_of_birth": "1999-05-28",
+    "phone": null,
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 109,
+        "department_id": 3,
+        "visit_date": "2026-10-29",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0036",
+        "collected_at": "2026-10-14",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88023",
+        "dispensed_on": "2026-10-28",
+        "total_amount": 84.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1123",
+    "full_name": "Rahul Iyer",
+    "gender": "M",
+    "date_of_birth": "1995-11-22",
+    "phone": "9865783806",
+    "registered_on": "2026-10-07",
+    "visits": [
+      {
+        "visit_id": 110,
+        "department_id": 5,
+        "visit_date": "2026-10-07",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 157,
+        "department_id": 3,
+        "visit_date": "2026-10-09",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1124",
+    "full_name": "Mohammed Sharma",
+    "gender": "M",
+    "date_of_birth": "1979-04-26",
+    "phone": "9845899440",
+    "registered_on": "2026-10-05",
+    "visits": [
+      {
+        "visit_id": 111,
+        "department_id": 1,
+        "visit_date": "2026-10-05",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1125",
+    "full_name": "Kavya Irfan",
+    "gender": "M",
+    "date_of_birth": "1997-05-07",
+    "phone": "9831386576",
+    "registered_on": "2026-10-17",
+    "visits": [
+      {
+        "visit_id": 112,
+        "department_id": 4,
+        "visit_date": "2026-10-17",
+        "fee_amount": 1200.5
+      },
+      {
+        "visit_id": 167,
+        "department_id": 4,
+        "visit_date": "2026-10-27",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1126",
+    "full_name": "Arjun Menon",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9847763008",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 113,
+        "department_id": 3,
+        "visit_date": "2026-10-29",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0026",
+        "collected_at": "2026-10-26",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0062",
+        "collected_at": "2026-10-11",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88038",
+        "dispensed_on": "2026-10-23",
+        "total_amount": 165.75
+      }
+    ]
+  },
+  {
+    "patient_id": "P1127",
+    "full_name": "Karthik Sharma",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9885405783",
+    "registered_on": "2026-10-18",
+    "visits": [
+      {
+        "visit_id": 114,
+        "department_id": 1,
+        "visit_date": "2026-10-18",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1128",
+    "full_name": "Arjun Nair",
+    "gender": "M",
+    "date_of_birth": "2000-08-28",
+    "phone": "9859070856",
+    "registered_on": "2026-10-07",
+    "visits": [
+      {
+        "visit_id": 115,
+        "department_id": 5,
+        "visit_date": "2026-10-07",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0010",
+        "collected_at": "2026-10-12",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88029",
+        "dispensed_on": "2026-10-15",
+        "total_amount": 85.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1129",
+    "full_name": "Lakshmi Sharma",
+    "gender": "M",
+    "date_of_birth": "1985-07-02",
+    "phone": "9879190008",
+    "registered_on": "2026-10-30",
+    "visits": [
+      {
+        "visit_id": 116,
+        "department_id": 3,
+        "visit_date": "2026-10-30",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1130",
+    "full_name": "Vikram Menon",
+    "gender": "M",
+    "date_of_birth": "1986-04-21",
+    "phone": "9824710878",
+    "registered_on": "2026-10-19",
+    "visits": [
+      {
+        "visit_id": 117,
+        "department_id": 1,
+        "visit_date": "2026-10-19",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88036",
+        "dispensed_on": "2026-10-06",
+        "total_amount": 112.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1131",
+    "full_name": "Lakshmi Kumar",
+    "gender": "F",
+    "date_of_birth": "1988-07-08",
+    "phone": "9861028283",
+    "registered_on": "2026-10-22",
+    "visits": [
+      {
+        "visit_id": 118,
+        "department_id": 1,
+        "visit_date": "2026-10-22",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1132",
+    "full_name": "Sneha Iyer",
+    "gender": "F",
+    "date_of_birth": "1974-02-23",
+    "phone": "9892071195",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 119,
+        "department_id": 2,
+        "visit_date": "2026-10-28",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1133",
+    "full_name": "Meera Iyer",
+    "gender": "F",
+    "date_of_birth": "1985-08-15",
+    "phone": "9857551594",
+    "registered_on": "2026-10-28",
+    "visits": [
+      {
+        "visit_id": 120,
+        "department_id": 5,
+        "visit_date": "2026-10-28",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0012",
+        "collected_at": "2026-10-03",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88009",
+        "dispensed_on": "2026-10-23",
+        "total_amount": 109.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1134",
+    "full_name": "Priya Rao",
+    "gender": "F",
+    "date_of_birth": "1974-04-20",
+    "phone": "9856815569",
+    "registered_on": "2026-10-30",
+    "visits": [
+      {
+        "visit_id": 121,
+        "department_id": 3,
+        "visit_date": "2026-10-30",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1135",
+    "full_name": "Arjun Sharma",
+    "gender": "U",
+    "date_of_birth": null,
+    "phone": "9820607151",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 122,
+        "department_id": 4,
+        "visit_date": "2026-10-15",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0023",
+        "collected_at": "2026-10-16",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1136",
+    "full_name": "Priya Reddy",
+    "gender": "M",
+    "date_of_birth": "1995-01-18",
+    "phone": null,
+    "registered_on": "2026-10-14",
+    "visits": [
+      {
+        "visit_id": 123,
+        "department_id": 4,
+        "visit_date": "2026-10-14",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1137",
+    "full_name": "Mohammed Iyer",
+    "gender": "F",
+    "date_of_birth": "1986-06-02",
+    "phone": "9848553376",
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 124,
+        "department_id": 1,
+        "visit_date": "2026-10-21",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1138",
+    "full_name": "Kavya Kumar",
+    "gender": "F",
+    "date_of_birth": "1983-09-30",
+    "phone": "9814877451",
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 125,
+        "department_id": 2,
+        "visit_date": "2026-10-13",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1139",
+    "full_name": "Divya Nair",
+    "gender": "M",
+    "date_of_birth": "1977-10-07",
+    "phone": "9882920556",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 169,
+        "department_id": 4,
+        "visit_date": "2026-10-12",
+        "fee_amount": 500
+      },
+      {
+        "visit_id": 126,
+        "department_id": 5,
+        "visit_date": "2026-10-29",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1140",
+    "full_name": "Lakshmi Menon",
+    "gender": "F",
+    "date_of_birth": "1973-05-09",
+    "phone": "9849597485",
+    "registered_on": "2026-10-25",
+    "visits": [
+      {
+        "visit_id": 127,
+        "department_id": 2,
+        "visit_date": "2026-10-25",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1141",
+    "full_name": "Anitha Iyer",
+    "gender": "F",
+    "date_of_birth": "1971-04-23",
+    "phone": null,
+    "registered_on": "2026-10-13",
+    "visits": [
+      {
+        "visit_id": 128,
+        "department_id": 4,
+        "visit_date": "2026-10-13",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 174,
+        "department_id": 1,
+        "visit_date": "2026-10-15",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88042",
+        "dispensed_on": "2026-10-11",
+        "total_amount": 119.25
+      }
+    ]
+  },
+  {
+    "patient_id": "P1142",
+    "full_name": "Divya Kumar",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9825867870",
+    "registered_on": "2026-10-06",
+    "visits": [
+      {
+        "visit_id": 129,
+        "department_id": 5,
+        "visit_date": "2026-10-06",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1143",
+    "full_name": "Karthik Sharma",
+    "gender": "F",
+    "date_of_birth": "1970-12-29",
+    "phone": "9891300905",
+    "registered_on": "2026-10-23",
+    "visits": [
+      {
+        "visit_id": 130,
+        "department_id": 4,
+        "visit_date": "2026-10-23",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0061",
+        "collected_at": "2026-10-28",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1144",
+    "full_name": "Divya Nair",
+    "gender": "M",
+    "date_of_birth": null,
+    "phone": "9885721444",
+    "registered_on": "2026-10-27",
+    "visits": [
+      {
+        "visit_id": 131,
+        "department_id": 5,
+        "visit_date": "2026-10-27",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1145",
+    "full_name": "Lakshmi Reddy",
+    "gender": "M",
+    "date_of_birth": "1986-12-05",
+    "phone": "9869791674",
+    "registered_on": "2026-10-15",
+    "visits": [
+      {
+        "visit_id": 132,
+        "department_id": 5,
+        "visit_date": "2026-10-15",
+        "fee_amount": 1500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0060",
+        "collected_at": "2026-10-22",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1146",
+    "full_name": "Suresh Rao",
+    "gender": "F",
+    "date_of_birth": "1976-06-01",
+    "phone": null,
+    "registered_on": "2026-10-14",
+    "visits": [
+      {
+        "visit_id": 150,
+        "department_id": 2,
+        "visit_date": "2026-10-11",
+        "fee_amount": 1200.5
+      },
+      {
+        "visit_id": 133,
+        "department_id": 1,
+        "visit_date": "2026-10-14",
+        "fee_amount": 500
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0029",
+        "collected_at": "2026-10-21",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1147",
+    "full_name": "Meera Kumar",
+    "gender": "F",
+    "date_of_birth": "1999-06-30",
+    "phone": "9896688655",
+    "registered_on": "2026-10-12",
+    "visits": [
+      {
+        "visit_id": 134,
+        "department_id": 4,
+        "visit_date": "2026-10-12",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0039",
+        "collected_at": "2026-10-11",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88062",
+        "dispensed_on": "2026-10-17",
+        "total_amount": 106.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1148",
+    "full_name": "Suresh Irfan",
+    "gender": "M",
+    "date_of_birth": "1970-04-28",
+    "phone": "9862755436",
+    "registered_on": "2026-10-24",
+    "visits": [
+      {
+        "visit_id": 135,
+        "department_id": 1,
+        "visit_date": "2026-10-24",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88002",
+        "dispensed_on": "2026-10-05",
+        "total_amount": 30
+      },
+      {
+        "rx_id": "RX-88014",
+        "dispensed_on": "2026-10-17",
+        "total_amount": 72.5
+      }
+    ]
+  },
+  {
+    "patient_id": "P1149",
+    "full_name": "Vikram Iyer",
+    "gender": "U",
+    "date_of_birth": "1975-04-21",
+    "phone": "9830820038",
+    "registered_on": "2026-10-30",
+    "visits": [
+      {
+        "visit_id": 173,
+        "department_id": 4,
+        "visit_date": "2026-10-14",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 136,
+        "department_id": 1,
+        "visit_date": "2026-10-30",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1150",
+    "full_name": "Ravi Reddy",
+    "gender": "M",
+    "date_of_birth": "1991-08-24",
+    "phone": "9816533225",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 137,
+        "department_id": 4,
+        "visit_date": "2026-10-02",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1151",
+    "full_name": "Karthik Reddy",
+    "gender": "F",
+    "date_of_birth": "1990-11-04",
+    "phone": "9853038943",
+    "registered_on": "2026-10-29",
+    "visits": [
+      {
+        "visit_id": 138,
+        "department_id": 5,
+        "visit_date": "2026-10-29",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0027",
+        "collected_at": "2026-10-13",
+        "status": "FINAL"
+      },
+      {
+        "report_id": "LR-202610-0038",
+        "collected_at": "2026-10-14",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1152",
+    "full_name": "Divya Irfan",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9856226575",
+    "registered_on": "2026-10-22",
+    "visits": [
+      {
+        "visit_id": 158,
+        "department_id": 4,
+        "visit_date": "2026-10-03",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 139,
+        "department_id": 5,
+        "visit_date": "2026-10-22",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1153",
+    "full_name": "Arjun Irfan",
+    "gender": "F",
+    "date_of_birth": "1975-10-24",
+    "phone": "9829374563",
+    "registered_on": "2026-10-30",
+    "visits": [
+      {
+        "visit_id": 171,
+        "department_id": 2,
+        "visit_date": "2026-10-09",
+        "fee_amount": 850
+      },
+      {
+        "visit_id": 159,
+        "department_id": 3,
+        "visit_date": "2026-10-21",
+        "fee_amount": 1200.5
+      },
+      {
+        "visit_id": 140,
+        "department_id": 5,
+        "visit_date": "2026-10-30",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1154",
+    "full_name": "Arjun Reddy",
+    "gender": "M",
+    "date_of_birth": "1994-01-04",
+    "phone": null,
+    "registered_on": "2026-10-24",
+    "visits": [
+      {
+        "visit_id": 141,
+        "department_id": 1,
+        "visit_date": "2026-10-24",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1155",
+    "full_name": "Anitha Reddy",
+    "gender": "M",
+    "date_of_birth": "1997-06-29",
+    "phone": "9838036618",
+    "registered_on": "2026-10-11",
+    "visits": [
+      {
+        "visit_id": 142,
+        "department_id": 1,
+        "visit_date": "2026-10-11",
+        "fee_amount": 600
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88046",
+        "dispensed_on": "2026-10-21",
+        "total_amount": 177
+      }
+    ]
+  },
+  {
+    "patient_id": "P1156",
+    "full_name": "Rahul Menon",
+    "gender": "F",
+    "date_of_birth": "1992-02-11",
+    "phone": "9842122457",
+    "registered_on": "2026-10-25",
+    "visits": [
+      {
+        "visit_id": 143,
+        "department_id": 4,
+        "visit_date": "2026-10-25",
+        "fee_amount": 850
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0005",
+        "collected_at": "2026-10-20",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  },
+  {
+    "patient_id": "P1158",
+    "full_name": "Vikram Iyer",
+    "gender": "F",
+    "date_of_birth": "1979-10-19",
+    "phone": "9842981324",
+    "registered_on": "2026-10-21",
+    "visits": [
+      {
+        "visit_id": 144,
+        "department_id": 3,
+        "visit_date": "2026-10-21",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88059",
+        "dispensed_on": "2026-10-19",
+        "total_amount": 33
+      }
+    ]
+  },
+  {
+    "patient_id": "P1159",
+    "full_name": "Lakshmi Sharma",
+    "gender": "F",
+    "date_of_birth": "1989-07-08",
+    "phone": "9882764376",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 145,
+        "department_id": 1,
+        "visit_date": "2026-10-02",
+        "fee_amount": 500
+      },
+      {
+        "visit_id": 165,
+        "department_id": 2,
+        "visit_date": "2026-10-06",
+        "fee_amount": null
+      }
+    ],
+    "lab_reports": [],
+    "prescriptions": [
+      {
+        "rx_id": "RX-88052",
+        "dispensed_on": "2026-10-15",
+        "total_amount": 103
+      }
+    ]
+  },
+  {
+    "patient_id": "P1160",
+    "full_name": "Arjun Irfan",
+    "gender": "F",
+    "date_of_birth": null,
+    "phone": "9877878323",
+    "registered_on": "2026-10-02",
+    "visits": [
+      {
+        "visit_id": 146,
+        "department_id": 5,
+        "visit_date": "2026-10-02",
+        "fee_amount": 1200.5
+      }
+    ],
+    "lab_reports": [
+      {
+        "report_id": "LR-202610-0055",
+        "collected_at": "2026-10-07",
+        "status": "FINAL"
+      }
+    ],
+    "prescriptions": []
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "file_sizes_bytes": {
+    "patient_summary.json": 74740,
+    "visits_flat.csv": 8565,
+    "dispensing_report.xml": 7924
+  },
+  "avg_parse_ms": {
+    "CSV": 0.2579,
+    "JSON": 0.449,
+    "XML": 0.1409
+  },
+  "roundtrip_identical": true
+}

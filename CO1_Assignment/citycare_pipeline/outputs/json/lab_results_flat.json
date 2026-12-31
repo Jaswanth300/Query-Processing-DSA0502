@@ -1,0 +1,1973 @@
+[
+  {
+    "report_id": "LR-202610-0001",
+    "patient_id": "P1096",
+    "collected_date": "2026-10-14",
+    "test_code": "CHOL",
+    "value_num": 193.28,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0002",
+    "patient_id": "P1055",
+    "collected_date": "2026-10-16",
+    "test_code": "CHOL",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0002",
+    "patient_id": "P1055",
+    "collected_date": "2026-10-16",
+    "test_code": "HB",
+    "value_num": 18.27,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0003",
+    "patient_id": "P1027",
+    "collected_date": "2026-10-14",
+    "test_code": "GLU-F",
+    "value_num": 103.74,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0003",
+    "patient_id": "P1027",
+    "collected_date": "2026-10-14",
+    "test_code": "CHOL",
+    "value_num": 177.78,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0003",
+    "patient_id": "P1027",
+    "collected_date": "2026-10-14",
+    "test_code": "HB",
+    "value_num": 12.35,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0004",
+    "patient_id": "P1056",
+    "collected_date": "2026-10-08",
+    "test_code": "HB",
+    "value_num": 13.62,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0004",
+    "patient_id": "P1056",
+    "collected_date": "2026-10-08",
+    "test_code": "TSH",
+    "value_num": 1.38,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0005",
+    "patient_id": "P1156",
+    "collected_date": "2026-10-20",
+    "test_code": "GLU-F",
+    "value_num": 76.84,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0005",
+    "patient_id": "P1156",
+    "collected_date": "2026-10-20",
+    "test_code": "TSH",
+    "value_num": 4.41,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0005",
+    "patient_id": "P1156",
+    "collected_date": "2026-10-20",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0006",
+    "patient_id": "P1004",
+    "collected_date": "2026-10-19",
+    "test_code": "CHOL",
+    "value_num": 169.21,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0006",
+    "patient_id": "P1004",
+    "collected_date": "2026-10-19",
+    "test_code": "TSH",
+    "value_num": 4.55,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0007",
+    "patient_id": "P1011",
+    "collected_date": "2026-10-18",
+    "test_code": "CHOL",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0007",
+    "patient_id": "P1011",
+    "collected_date": "2026-10-18",
+    "test_code": "GLU-F",
+    "value_num": 75.56,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0007",
+    "patient_id": "P1011",
+    "collected_date": "2026-10-18",
+    "test_code": "TSH",
+    "value_num": 1.19,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0008",
+    "patient_id": "P1017",
+    "collected_date": "2026-10-24",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0008",
+    "patient_id": "P1017",
+    "collected_date": "2026-10-24",
+    "test_code": "CHOL",
+    "value_num": 177.58,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0009",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-16",
+    "test_code": "TSH",
+    "value_num": 3.53,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0009",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-16",
+    "test_code": "CHOL",
+    "value_num": 111.82,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0009",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-16",
+    "test_code": "GLU-F",
+    "value_num": 86.27,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0009",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-16",
+    "test_code": "HB",
+    "value_num": 19.32,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0010",
+    "patient_id": "P1128",
+    "collected_date": "2026-10-12",
+    "test_code": "GLU-F",
+    "value_num": 103.53,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0010",
+    "patient_id": "P1128",
+    "collected_date": "2026-10-12",
+    "test_code": "CHOL",
+    "value_num": 96.34,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0010",
+    "patient_id": "P1128",
+    "collected_date": "2026-10-12",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0011",
+    "patient_id": "P1010",
+    "collected_date": "2026-10-17",
+    "test_code": "TSH",
+    "value_num": 3.4,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0011",
+    "patient_id": "P1010",
+    "collected_date": "2026-10-17",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0012",
+    "patient_id": "P1133",
+    "collected_date": "2026-10-03",
+    "test_code": "CHOL",
+    "value_num": 199.65,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0013",
+    "patient_id": "P1052",
+    "collected_date": "2026-10-08",
+    "test_code": "CHOL",
+    "value_num": 162.11,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0013",
+    "patient_id": "P1052",
+    "collected_date": "2026-10-08",
+    "test_code": "GLU-F",
+    "value_num": 119.48,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0014",
+    "patient_id": "P1007",
+    "collected_date": "2026-10-28",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0015",
+    "patient_id": "P1061",
+    "collected_date": "2026-10-15",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0015",
+    "patient_id": "P1061",
+    "collected_date": "2026-10-15",
+    "test_code": "HB",
+    "value_num": 14.18,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0016",
+    "patient_id": "P1035",
+    "collected_date": "2026-10-09",
+    "test_code": "HB",
+    "value_num": 19.22,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0017",
+    "patient_id": "P1084",
+    "collected_date": "2026-10-11",
+    "test_code": "HB",
+    "value_num": 17.45,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0017",
+    "patient_id": "P1084",
+    "collected_date": "2026-10-11",
+    "test_code": "CHOL",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0018",
+    "patient_id": "P1054",
+    "collected_date": "2026-10-13",
+    "test_code": "HB",
+    "value_num": 13.18,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0018",
+    "patient_id": "P1054",
+    "collected_date": "2026-10-13",
+    "test_code": "CHOL",
+    "value_num": 124.81,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0018",
+    "patient_id": "P1054",
+    "collected_date": "2026-10-13",
+    "test_code": "TSH",
+    "value_num": 3.36,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0019",
+    "patient_id": "P1067",
+    "collected_date": "2026-10-04",
+    "test_code": "CHOL",
+    "value_num": 170.5,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0020",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-27",
+    "test_code": "GLU-F",
+    "value_num": 82.24,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0020",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-27",
+    "test_code": "HB",
+    "value_num": 15.73,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0021",
+    "patient_id": "P1051",
+    "collected_date": "2026-10-16",
+    "test_code": "HB",
+    "value_num": 19.02,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0021",
+    "patient_id": "P1051",
+    "collected_date": "2026-10-16",
+    "test_code": "GLU-F",
+    "value_num": 86.54,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0022",
+    "patient_id": "P1045",
+    "collected_date": "2026-10-05",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0022",
+    "patient_id": "P1045",
+    "collected_date": "2026-10-05",
+    "test_code": "GLU-F",
+    "value_num": 76.8,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0022",
+    "patient_id": "P1045",
+    "collected_date": "2026-10-05",
+    "test_code": "HB",
+    "value_num": 10.96,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0023",
+    "patient_id": "P1135",
+    "collected_date": "2026-10-16",
+    "test_code": "CHOL",
+    "value_num": 144.12,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0024",
+    "patient_id": "P1100",
+    "collected_date": "2026-10-09",
+    "test_code": "GLU-F",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0024",
+    "patient_id": "P1100",
+    "collected_date": "2026-10-09",
+    "test_code": "HB",
+    "value_num": 17.42,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0024",
+    "patient_id": "P1100",
+    "collected_date": "2026-10-09",
+    "test_code": "CHOL",
+    "value_num": 109.42,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0025",
+    "patient_id": "P1057",
+    "collected_date": "2026-10-07",
+    "test_code": "GLU-F",
+    "value_num": 112.84,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0025",
+    "patient_id": "P1057",
+    "collected_date": "2026-10-07",
+    "test_code": "HB",
+    "value_num": 10.66,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0025",
+    "patient_id": "P1057",
+    "collected_date": "2026-10-07",
+    "test_code": "TSH",
+    "value_num": 2.73,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0026",
+    "patient_id": "P1126",
+    "collected_date": "2026-10-26",
+    "test_code": "GLU-F",
+    "value_num": 56.05,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0026",
+    "patient_id": "P1126",
+    "collected_date": "2026-10-26",
+    "test_code": "HB",
+    "value_num": 11.59,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0027",
+    "patient_id": "P1151",
+    "collected_date": "2026-10-13",
+    "test_code": "TSH",
+    "value_num": 1.92,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0028",
+    "patient_id": "P1083",
+    "collected_date": "2026-10-23",
+    "test_code": "CHOL",
+    "value_num": 171.3,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0028",
+    "patient_id": "P1083",
+    "collected_date": "2026-10-23",
+    "test_code": "TSH",
+    "value_num": 1.85,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0028",
+    "patient_id": "P1083",
+    "collected_date": "2026-10-23",
+    "test_code": "GLU-F",
+    "value_num": 82.68,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0028",
+    "patient_id": "P1083",
+    "collected_date": "2026-10-23",
+    "test_code": "HB",
+    "value_num": 12.03,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0029",
+    "patient_id": "P1146",
+    "collected_date": "2026-10-21",
+    "test_code": "GLU-F",
+    "value_num": 65.92,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0029",
+    "patient_id": "P1146",
+    "collected_date": "2026-10-21",
+    "test_code": "TSH",
+    "value_num": 4.52,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0029",
+    "patient_id": "P1146",
+    "collected_date": "2026-10-21",
+    "test_code": "HB",
+    "value_num": 11.21,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0030",
+    "patient_id": "P1054",
+    "collected_date": "2026-10-27",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0030",
+    "patient_id": "P1054",
+    "collected_date": "2026-10-27",
+    "test_code": "HB",
+    "value_num": 11.92,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0030",
+    "patient_id": "P1054",
+    "collected_date": "2026-10-27",
+    "test_code": "CHOL",
+    "value_num": 143.06,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0031",
+    "patient_id": "P1058",
+    "collected_date": "2026-10-04",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0032",
+    "patient_id": "P1097",
+    "collected_date": "2026-10-01",
+    "test_code": "TSH",
+    "value_num": 2.95,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0033",
+    "patient_id": "P1112",
+    "collected_date": "2026-10-27",
+    "test_code": "GLU-F",
+    "value_num": 106.9,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0033",
+    "patient_id": "P1112",
+    "collected_date": "2026-10-27",
+    "test_code": "HB",
+    "value_num": 12.98,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0033",
+    "patient_id": "P1112",
+    "collected_date": "2026-10-27",
+    "test_code": "CHOL",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0034",
+    "patient_id": "P1001",
+    "collected_date": "2026-10-12",
+    "test_code": "GLU-F",
+    "value_num": 76.57,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0034",
+    "patient_id": "P1001",
+    "collected_date": "2026-10-12",
+    "test_code": "HB",
+    "value_num": 13.22,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0034",
+    "patient_id": "P1001",
+    "collected_date": "2026-10-12",
+    "test_code": "TSH",
+    "value_num": 3.15,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0034",
+    "patient_id": "P1001",
+    "collected_date": "2026-10-12",
+    "test_code": "CHOL",
+    "value_num": 120.77,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0035",
+    "patient_id": "P1113",
+    "collected_date": "2026-10-14",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0035",
+    "patient_id": "P1113",
+    "collected_date": "2026-10-14",
+    "test_code": "CHOL",
+    "value_num": 226.07,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0035",
+    "patient_id": "P1113",
+    "collected_date": "2026-10-14",
+    "test_code": "TSH",
+    "value_num": 3.92,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0036",
+    "patient_id": "P1122",
+    "collected_date": "2026-10-14",
+    "test_code": "TSH",
+    "value_num": 4.17,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0036",
+    "patient_id": "P1122",
+    "collected_date": "2026-10-14",
+    "test_code": "HB",
+    "value_num": 16.08,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0036",
+    "patient_id": "P1122",
+    "collected_date": "2026-10-14",
+    "test_code": "GLU-F",
+    "value_num": 68.19,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0036",
+    "patient_id": "P1122",
+    "collected_date": "2026-10-14",
+    "test_code": "CHOL",
+    "value_num": 204.33,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0037",
+    "patient_id": "P1038",
+    "collected_date": "2026-10-04",
+    "test_code": "HB",
+    "value_num": 15.45,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0037",
+    "patient_id": "P1038",
+    "collected_date": "2026-10-04",
+    "test_code": "CHOL",
+    "value_num": 218.9,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0037",
+    "patient_id": "P1038",
+    "collected_date": "2026-10-04",
+    "test_code": "GLU-F",
+    "value_num": 97.42,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0038",
+    "patient_id": "P1151",
+    "collected_date": "2026-10-14",
+    "test_code": "HB",
+    "value_num": 18.34,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0039",
+    "patient_id": "P1147",
+    "collected_date": "2026-10-11",
+    "test_code": "TSH",
+    "value_num": 2.93,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0039",
+    "patient_id": "P1147",
+    "collected_date": "2026-10-11",
+    "test_code": "GLU-F",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0040",
+    "patient_id": "P1069",
+    "collected_date": "2026-10-24",
+    "test_code": "TSH",
+    "value_num": 3.99,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0040",
+    "patient_id": "P1069",
+    "collected_date": "2026-10-24",
+    "test_code": "GLU-F",
+    "value_num": 72.07,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0040",
+    "patient_id": "P1069",
+    "collected_date": "2026-10-24",
+    "test_code": "CHOL",
+    "value_num": 199.72,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0041",
+    "patient_id": "P1049",
+    "collected_date": "2026-10-23",
+    "test_code": "TSH",
+    "value_num": 2.49,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0041",
+    "patient_id": "P1049",
+    "collected_date": "2026-10-23",
+    "test_code": "HB",
+    "value_num": 18.45,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0041",
+    "patient_id": "P1049",
+    "collected_date": "2026-10-23",
+    "test_code": "CHOL",
+    "value_num": 207.61,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0041",
+    "patient_id": "P1049",
+    "collected_date": "2026-10-23",
+    "test_code": "GLU-F",
+    "value_num": 88.18,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0042",
+    "patient_id": "P1119",
+    "collected_date": "2026-10-28",
+    "test_code": "GLU-F",
+    "value_num": 97.88,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0043",
+    "patient_id": "P1089",
+    "collected_date": "2026-10-28",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0044",
+    "patient_id": "P1058",
+    "collected_date": "2026-10-12",
+    "test_code": "HB",
+    "value_num": 16.32,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0044",
+    "patient_id": "P1058",
+    "collected_date": "2026-10-12",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0044",
+    "patient_id": "P1058",
+    "collected_date": "2026-10-12",
+    "test_code": "CHOL",
+    "value_num": 136.93,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0044",
+    "patient_id": "P1058",
+    "collected_date": "2026-10-12",
+    "test_code": "GLU-F",
+    "value_num": 85.88,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0045",
+    "patient_id": "P1078",
+    "collected_date": "2026-10-02",
+    "test_code": "HB",
+    "value_num": 11.39,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0045",
+    "patient_id": "P1078",
+    "collected_date": "2026-10-02",
+    "test_code": "CHOL",
+    "value_num": 181.84,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0045",
+    "patient_id": "P1078",
+    "collected_date": "2026-10-02",
+    "test_code": "GLU-F",
+    "value_num": 106.13,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0045",
+    "patient_id": "P1078",
+    "collected_date": "2026-10-02",
+    "test_code": "TSH",
+    "value_num": 0.96,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0046",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-22",
+    "test_code": "TSH",
+    "value_num": 0.47,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0046",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-22",
+    "test_code": "GLU-F",
+    "value_num": 69.39,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0046",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-22",
+    "test_code": "CHOL",
+    "value_num": 167.64,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0047",
+    "patient_id": "P1044",
+    "collected_date": "2026-10-11",
+    "test_code": "TSH",
+    "value_num": 3.49,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0047",
+    "patient_id": "P1044",
+    "collected_date": "2026-10-11",
+    "test_code": "HB",
+    "value_num": 18.75,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0048",
+    "patient_id": "P1079",
+    "collected_date": "2026-10-22",
+    "test_code": "TSH",
+    "value_num": 0.82,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0048",
+    "patient_id": "P1079",
+    "collected_date": "2026-10-22",
+    "test_code": "CHOL",
+    "value_num": 173.76,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0048",
+    "patient_id": "P1079",
+    "collected_date": "2026-10-22",
+    "test_code": "GLU-F",
+    "value_num": 69.72,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0049",
+    "patient_id": "P1014",
+    "collected_date": "2026-10-25",
+    "test_code": "GLU-F",
+    "value_num": 96.14,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0049",
+    "patient_id": "P1014",
+    "collected_date": "2026-10-25",
+    "test_code": "CHOL",
+    "value_num": 138.4,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0050",
+    "patient_id": "P1046",
+    "collected_date": "2026-10-25",
+    "test_code": "CHOL",
+    "value_num": 198.0,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0051",
+    "patient_id": "P1023",
+    "collected_date": "2026-10-08",
+    "test_code": "CHOL",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0051",
+    "patient_id": "P1023",
+    "collected_date": "2026-10-08",
+    "test_code": "GLU-F",
+    "value_num": 122.98,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0051",
+    "patient_id": "P1023",
+    "collected_date": "2026-10-08",
+    "test_code": "TSH",
+    "value_num": 2.59,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0051",
+    "patient_id": "P1023",
+    "collected_date": "2026-10-08",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0052",
+    "patient_id": "P1099",
+    "collected_date": "2026-10-05",
+    "test_code": "HB",
+    "value_num": 13.06,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0052",
+    "patient_id": "P1099",
+    "collected_date": "2026-10-05",
+    "test_code": "CHOL",
+    "value_num": 141.27,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0053",
+    "patient_id": "P1049",
+    "collected_date": "2026-10-01",
+    "test_code": "GLU-F",
+    "value_num": 125.43,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0054",
+    "patient_id": "P1094",
+    "collected_date": "2026-10-22",
+    "test_code": "TSH",
+    "value_num": 3.12,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0054",
+    "patient_id": "P1094",
+    "collected_date": "2026-10-22",
+    "test_code": "CHOL",
+    "value_num": 151.85,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0054",
+    "patient_id": "P1094",
+    "collected_date": "2026-10-22",
+    "test_code": "HB",
+    "value_num": 14.74,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0054",
+    "patient_id": "P1094",
+    "collected_date": "2026-10-22",
+    "test_code": "GLU-F",
+    "value_num": 100.44,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0055",
+    "patient_id": "P1160",
+    "collected_date": "2026-10-07",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0055",
+    "patient_id": "P1160",
+    "collected_date": "2026-10-07",
+    "test_code": "TSH",
+    "value_num": 1.17,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0055",
+    "patient_id": "P1160",
+    "collected_date": "2026-10-07",
+    "test_code": "CHOL",
+    "value_num": 123.02,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0055",
+    "patient_id": "P1160",
+    "collected_date": "2026-10-07",
+    "test_code": "GLU-F",
+    "value_num": 58.78,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0056",
+    "patient_id": "P1004",
+    "collected_date": "2026-10-04",
+    "test_code": "GLU-F",
+    "value_num": 101.43,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0056",
+    "patient_id": "P1004",
+    "collected_date": "2026-10-04",
+    "test_code": "HB",
+    "value_num": 12.82,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0056",
+    "patient_id": "P1004",
+    "collected_date": "2026-10-04",
+    "test_code": "TSH",
+    "value_num": 4.06,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0056",
+    "patient_id": "P1004",
+    "collected_date": "2026-10-04",
+    "test_code": "CHOL",
+    "value_num": 186.69,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0057",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-26",
+    "test_code": "TSH",
+    "value_num": 0.72,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0057",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-26",
+    "test_code": "GLU-F",
+    "value_num": 84.25,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0057",
+    "patient_id": "P1036",
+    "collected_date": "2026-10-26",
+    "test_code": "CHOL",
+    "value_num": 147.69,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0058",
+    "patient_id": "P1043",
+    "collected_date": "2026-10-20",
+    "test_code": "HB",
+    "value_num": 14.82,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0058",
+    "patient_id": "P1043",
+    "collected_date": "2026-10-20",
+    "test_code": "GLU-F",
+    "value_num": 99.1,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0059",
+    "patient_id": "P1034",
+    "collected_date": "2026-10-01",
+    "test_code": "CHOL",
+    "value_num": 104.49,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0060",
+    "patient_id": "P1145",
+    "collected_date": "2026-10-22",
+    "test_code": "CHOL",
+    "value_num": 129.31,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0061",
+    "patient_id": "P1143",
+    "collected_date": "2026-10-28",
+    "test_code": "HB",
+    "value_num": 11.84,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0062",
+    "patient_id": "P1126",
+    "collected_date": "2026-10-11",
+    "test_code": "HB",
+    "value_num": 13.86,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0062",
+    "patient_id": "P1126",
+    "collected_date": "2026-10-11",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0062",
+    "patient_id": "P1126",
+    "collected_date": "2026-10-11",
+    "test_code": "CHOL",
+    "value_num": 107.79,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0063",
+    "patient_id": "P1005",
+    "collected_date": "2026-10-21",
+    "test_code": "HB",
+    "value_num": 17.64,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0064",
+    "patient_id": "P1117",
+    "collected_date": "2026-10-20",
+    "test_code": "GLU-F",
+    "value_num": 79.4,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0065",
+    "patient_id": "P1116",
+    "collected_date": "2026-10-18",
+    "test_code": "TSH",
+    "value_num": 3.03,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0066",
+    "patient_id": "P5047",
+    "collected_date": "2026-10-07",
+    "test_code": "CHOL",
+    "value_num": 122.25,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0066",
+    "patient_id": "P5047",
+    "collected_date": "2026-10-07",
+    "test_code": "HB",
+    "value_num": 12.37,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0067",
+    "patient_id": "P5048",
+    "collected_date": "2026-10-16",
+    "test_code": "CHOL",
+    "value_num": 174.97,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0068",
+    "patient_id": "P5567",
+    "collected_date": "2026-10-10",
+    "test_code": "GLU-F",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0068",
+    "patient_id": "P5567",
+    "collected_date": "2026-10-10",
+    "test_code": "TSH",
+    "value_num": 1.7,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0068",
+    "patient_id": "P5567",
+    "collected_date": "2026-10-10",
+    "test_code": "HB",
+    "value_num": 15.97,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0068",
+    "patient_id": "P5567",
+    "collected_date": "2026-10-10",
+    "test_code": "CHOL",
+    "value_num": 149.31,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0069",
+    "patient_id": "P5617",
+    "collected_date": "2026-10-23",
+    "test_code": "TSH",
+    "value_num": 2.99,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0069",
+    "patient_id": "P5617",
+    "collected_date": "2026-10-23",
+    "test_code": "CHOL",
+    "value_num": 186.1,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0069",
+    "patient_id": "P5617",
+    "collected_date": "2026-10-23",
+    "test_code": "HB",
+    "value_num": 19.17,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0070",
+    "patient_id": "P5361",
+    "collected_date": "2026-10-25",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0070",
+    "patient_id": "P5361",
+    "collected_date": "2026-10-25",
+    "test_code": "GLU-F",
+    "value_num": 70.09,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0070",
+    "patient_id": "P5361",
+    "collected_date": "2026-10-25",
+    "test_code": "HB",
+    "value_num": 13.02,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0070",
+    "patient_id": "P5361",
+    "collected_date": "2026-10-25",
+    "test_code": "CHOL",
+    "value_num": 188.54,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0071",
+    "patient_id": "P5464",
+    "collected_date": "2026-10-14",
+    "test_code": "CHOL",
+    "value_num": 202.78,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0071",
+    "patient_id": "P5464",
+    "collected_date": "2026-10-14",
+    "test_code": "HB",
+    "value_num": 10.83,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0072",
+    "patient_id": "P5762",
+    "collected_date": "2026-10-19",
+    "test_code": "GLU-F",
+    "value_num": 123.98,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0072",
+    "patient_id": "P5762",
+    "collected_date": "2026-10-19",
+    "test_code": "TSH",
+    "value_num": 3.24,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0072",
+    "patient_id": "P5762",
+    "collected_date": "2026-10-19",
+    "test_code": "CHOL",
+    "value_num": 164.86,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0072",
+    "patient_id": "P5762",
+    "collected_date": "2026-10-19",
+    "test_code": "HB",
+    "value_num": 15.49,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0073",
+    "patient_id": "P5727",
+    "collected_date": "2026-10-19",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0073",
+    "patient_id": "P5727",
+    "collected_date": "2026-10-19",
+    "test_code": "CHOL",
+    "value_num": 184.69,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0074",
+    "patient_id": "P5725",
+    "collected_date": "2026-10-11",
+    "test_code": "HB",
+    "value_num": 15.37,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0074",
+    "patient_id": "P5725",
+    "collected_date": "2026-10-11",
+    "test_code": "TSH",
+    "value_num": 4.1,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0075",
+    "patient_id": "P5771",
+    "collected_date": "2026-10-20",
+    "test_code": "HB",
+    "value_num": 14.48,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0076",
+    "patient_id": "P5699",
+    "collected_date": "2026-10-17",
+    "test_code": "CHOL",
+    "value_num": 193.01,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0077",
+    "patient_id": "P5457",
+    "collected_date": "2026-10-21",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0077",
+    "patient_id": "P5457",
+    "collected_date": "2026-10-21",
+    "test_code": "CHOL",
+    "value_num": 199.62,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0078",
+    "patient_id": "P5793",
+    "collected_date": "2026-10-25",
+    "test_code": "GLU-F",
+    "value_num": 105.54,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0079",
+    "patient_id": "P5074",
+    "collected_date": "2026-10-06",
+    "test_code": "CHOL",
+    "value_num": 101.08,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0080",
+    "patient_id": "P5842",
+    "collected_date": "2026-10-12",
+    "test_code": "CHOL",
+    "value_num": 148.19,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0080",
+    "patient_id": "P5842",
+    "collected_date": "2026-10-12",
+    "test_code": "GLU-F",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0080",
+    "patient_id": "P5842",
+    "collected_date": "2026-10-12",
+    "test_code": "TSH",
+    "value_num": null,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0080",
+    "patient_id": "P5842",
+    "collected_date": "2026-10-12",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0081",
+    "patient_id": "P5703",
+    "collected_date": "2026-10-10",
+    "test_code": "CHOL",
+    "value_num": 100.13,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0081",
+    "patient_id": "P5703",
+    "collected_date": "2026-10-10",
+    "test_code": "GLU-F",
+    "value_num": 108.65,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0081",
+    "patient_id": "P5703",
+    "collected_date": "2026-10-10",
+    "test_code": "TSH",
+    "value_num": 1.58,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0082",
+    "patient_id": "P5569",
+    "collected_date": "2026-10-24",
+    "test_code": "CHOL",
+    "value_num": 222.9,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0083",
+    "patient_id": "P5662",
+    "collected_date": "2026-10-25",
+    "test_code": "GLU-F",
+    "value_num": 73.82,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0083",
+    "patient_id": "P5662",
+    "collected_date": "2026-10-25",
+    "test_code": "HB",
+    "value_num": 15.59,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0084",
+    "patient_id": "P5075",
+    "collected_date": "2026-10-22",
+    "test_code": "HB",
+    "value_num": 13.67,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0084",
+    "patient_id": "P5075",
+    "collected_date": "2026-10-22",
+    "test_code": "CHOL",
+    "value_num": 134.21,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0084",
+    "patient_id": "P5075",
+    "collected_date": "2026-10-22",
+    "test_code": "GLU-F",
+    "value_num": 90.25,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0085",
+    "patient_id": "P5580",
+    "collected_date": "2026-10-21",
+    "test_code": "GLU-F",
+    "value_num": 106.21,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0085",
+    "patient_id": "P5580",
+    "collected_date": "2026-10-21",
+    "test_code": "HB",
+    "value_num": 13.69,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0085",
+    "patient_id": "P5580",
+    "collected_date": "2026-10-21",
+    "test_code": "CHOL",
+    "value_num": 160.31,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0085",
+    "patient_id": "P5580",
+    "collected_date": "2026-10-21",
+    "test_code": "TSH",
+    "value_num": 2.4,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0086",
+    "patient_id": "P5880",
+    "collected_date": "2026-10-01",
+    "test_code": "TSH",
+    "value_num": 0.65,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0086",
+    "patient_id": "P5880",
+    "collected_date": "2026-10-01",
+    "test_code": "CHOL",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0087",
+    "patient_id": "P5605",
+    "collected_date": "2026-10-22",
+    "test_code": "CHOL",
+    "value_num": 125.92,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0087",
+    "patient_id": "P5605",
+    "collected_date": "2026-10-22",
+    "test_code": "TSH",
+    "value_num": 1.57,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0087",
+    "patient_id": "P5605",
+    "collected_date": "2026-10-22",
+    "test_code": "HB",
+    "value_num": 14.03,
+    "unit": "g/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0088",
+    "patient_id": "P5776",
+    "collected_date": "2026-10-08",
+    "test_code": "GLU-F",
+    "value_num": 102.49,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0088",
+    "patient_id": "P5776",
+    "collected_date": "2026-10-08",
+    "test_code": "TSH",
+    "value_num": 2.39,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0089",
+    "patient_id": "P5379",
+    "collected_date": "2026-10-19",
+    "test_code": "CHOL",
+    "value_num": 101.35,
+    "unit": "mg/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0089",
+    "patient_id": "P5379",
+    "collected_date": "2026-10-19",
+    "test_code": "GLU-F",
+    "value_num": null,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0089",
+    "patient_id": "P5379",
+    "collected_date": "2026-10-19",
+    "test_code": "TSH",
+    "value_num": 1.49,
+    "unit": "mIU/L",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0090",
+    "patient_id": "P5670",
+    "collected_date": "2026-10-12",
+    "test_code": "TSH",
+    "value_num": 4.2,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0091",
+    "patient_id": "P5909",
+    "collected_date": "2026-10-27",
+    "test_code": "CHOL",
+    "value_num": 164.95,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0091",
+    "patient_id": "P5909",
+    "collected_date": "2026-10-27",
+    "test_code": "HB",
+    "value_num": 11.84,
+    "unit": "g/dL",
+    "flag": "LOW"
+  },
+  {
+    "report_id": "LR-202610-0092",
+    "patient_id": "P5831",
+    "collected_date": "2026-10-13",
+    "test_code": "CHOL",
+    "value_num": 151.06,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0092",
+    "patient_id": "P5831",
+    "collected_date": "2026-10-13",
+    "test_code": "GLU-F",
+    "value_num": 97.76,
+    "unit": "mg/dL",
+    "flag": "NORMAL"
+  },
+  {
+    "report_id": "LR-202610-0092",
+    "patient_id": "P5831",
+    "collected_date": "2026-10-13",
+    "test_code": "HB",
+    "value_num": 18.55,
+    "unit": "g/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0092",
+    "patient_id": "P5831",
+    "collected_date": "2026-10-13",
+    "test_code": "TSH",
+    "value_num": 4.27,
+    "unit": "mIU/L",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0093",
+    "patient_id": "P5900",
+    "collected_date": "2026-10-06",
+    "test_code": "GLU-F",
+    "value_num": 125.99,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0094",
+    "patient_id": "P5814",
+    "collected_date": "2026-10-27",
+    "test_code": "GLU-F",
+    "value_num": 98.06,
+    "unit": "mg/dL",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0094",
+    "patient_id": "P5814",
+    "collected_date": "2026-10-27",
+    "test_code": "TSH",
+    "value_num": 0.89,
+    "unit": "mIU/L",
+    "flag": "UNKNOWN"
+  },
+  {
+    "report_id": "LR-202610-0094",
+    "patient_id": "P5814",
+    "collected_date": "2026-10-27",
+    "test_code": "CHOL",
+    "value_num": 217.85,
+    "unit": "mg/dL",
+    "flag": "HIGH"
+  },
+  {
+    "report_id": "LR-202610-0095",
+    "patient_id": "P5488",
+    "collected_date": "2026-10-20",
+    "test_code": "HB",
+    "value_num": null,
+    "unit": "g/dL",
+    "flag": "UNKNOWN"
+  }
+]

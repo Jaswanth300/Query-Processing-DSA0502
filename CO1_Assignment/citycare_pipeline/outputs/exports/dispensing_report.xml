@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dispensing_report>
+  <prescription rx_id="RX-88001" patient_id="P1111" date="2026-10-12">
+    <total_amount>105.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88002" patient_id="P1148" date="2026-10-05">
+    <total_amount>30.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88003" patient_id="P1049" date="2026-10-24">
+    <total_amount>184.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88004" patient_id="P1102" date="2026-10-14">
+    <total_amount>70.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88005" patient_id="P1036" date="2026-10-22">
+    <total_amount>148.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88006" patient_id="P1024" date="2026-10-16">
+    <total_amount>12.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88007" patient_id="P1099" date="2026-10-13">
+    <total_amount>115.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88008" patient_id="P1044" date="2026-10-12">
+    <total_amount>91.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88009" patient_id="P1133" date="2026-10-23">
+    <total_amount>109.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88010" patient_id="P1088" date="2026-10-26">
+    <total_amount>124.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88011" patient_id="P1057" date="2026-10-08">
+    <total_amount>146.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88012" patient_id="P1069" date="2026-10-24">
+    <total_amount>51.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88013" patient_id="P1040" date="2026-10-04">
+    <total_amount>249.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88014" patient_id="P1148" date="2026-10-17">
+    <total_amount>72.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88015" patient_id="P1067" date="2026-10-09">
+    <total_amount>187.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88016" patient_id="P1026" date="2026-10-26">
+    <total_amount>108.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88017" patient_id="P1081" date="2026-10-10">
+    <total_amount>157.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88018" patient_id="P1066" date="2026-10-14">
+    <total_amount>174.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88019" patient_id="P1087" date="2026-10-20">
+    <total_amount>13.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88020" patient_id="P1075" date="2026-10-20">
+    <total_amount>32.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88021" patient_id="P1021" date="2026-10-13">
+    <total_amount>142.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88022" patient_id="P1059" date="2026-10-10">
+    <total_amount>13.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88023" patient_id="P1122" date="2026-10-28">
+    <total_amount>84.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88024" patient_id="P1112" date="2026-10-21">
+    <total_amount>118.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88025" patient_id="P1074" date="2026-10-01">
+    <total_amount>59.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88026" patient_id="P1102" date="2026-10-23">
+    <total_amount>61.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88027" patient_id="P1070" date="2026-10-24">
+    <total_amount>98.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88028" patient_id="P1013" date="2026-10-01">
+    <total_amount>14.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88029" patient_id="P1128" date="2026-10-15">
+    <total_amount>85.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88030" patient_id="P1065" date="2026-10-27">
+    <total_amount>120.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88031" patient_id="P1083" date="2026-10-24">
+    <total_amount>84.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88032" patient_id="P1004" date="2026-10-09">
+    <total_amount>93.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88034" patient_id="P1028" date="2026-10-08">
+    <total_amount>114.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88035" patient_id="P1049" date="2026-10-18">
+    <total_amount>105.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88036" patient_id="P1130" date="2026-10-06">
+    <total_amount>112.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88037" patient_id="P1018" date="2026-10-05">
+    <total_amount>73.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88038" patient_id="P1126" date="2026-10-23">
+    <total_amount>165.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88039" patient_id="P1016" date="2026-10-24">
+    <total_amount>30.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88040" patient_id="P1078" date="2026-10-07">
+    <total_amount>84.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88041" patient_id="P1046" date="2026-10-18">
+    <total_amount>150.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88042" patient_id="P1141" date="2026-10-11">
+    <total_amount>119.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88043" patient_id="P1115" date="2026-10-01">
+    <total_amount>205.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88044" patient_id="P1025" date="2026-10-12">
+    <total_amount>79.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88045" patient_id="P1084" date="2026-10-06">
+    <total_amount>175.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88046" patient_id="P1155" date="2026-10-21">
+    <total_amount>177.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88047" patient_id="P1075" date="2026-10-05">
+    <total_amount>113.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88048" patient_id="P1102" date="2026-10-07">
+    <total_amount>91.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88049" patient_id="P1106" date="2026-10-12">
+    <total_amount>151.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88051" patient_id="P1121" date="2026-10-07">
+    <total_amount>164.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88052" patient_id="P1159" date="2026-10-15">
+    <total_amount>103.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88053" patient_id="P1081" date="2026-10-20">
+    <total_amount>54.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88054" patient_id="P1079" date="2026-10-13">
+    <total_amount>100.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88055" patient_id="P1008" date="2026-10-09">
+    <total_amount>122.25</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88056" patient_id="P1080" date="2026-10-11">
+    <total_amount>103.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88057" patient_id="P1035" date="2026-10-30">
+    <total_amount>116.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88059" patient_id="P1158" date="2026-10-19">
+    <total_amount>33.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88060" patient_id="P1121" date="2026-10-12">
+    <total_amount>117.75</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88062" patient_id="P1147" date="2026-10-17">
+    <total_amount>106.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88063" patient_id="P1078" date="2026-10-10">
+    <total_amount>114.00</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88064" patient_id="P1047" date="2026-10-29">
+    <total_amount>187.50</total_amount>
+  </prescription>
+  <prescription rx_id="RX-88065" patient_id="P1042" date="2026-10-04">
+    <total_amount>134.50</total_amount>
+  </prescription>
+</dispensing_report>

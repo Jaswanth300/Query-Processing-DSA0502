@@ -1,0 +1,18 @@
+{
+  "patients_loaded": 149,
+  "visits_loaded": 174,
+  "lab_reports_loaded": 58,
+  "lab_results_loaded": 132,
+  "prescriptions_loaded": 61,
+  "rx_items_loaded": 191,
+  "lab_linkage": {
+    "matched": 57,
+    "orphan": 87,
+    "ambiguous": 1
+  },
+  "rx_linkage": {
+    "matched": 61,
+    "orphan": 33,
+    "ambiguous": 0
+  }
+}

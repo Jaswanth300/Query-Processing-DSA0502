@@ -1,0 +1,25 @@
+raw_row,reason
+"{""patient_id"": ""1001"", ""full_name"": ""Ravi Rao"", ""gender"": ""F"", ""dob"": ""1998-01-14"", ""phone"": """", ""visit_date"": ""2026-10-14"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1003"", ""full_name"": ""Iyer, Anitha"", ""gender"": ""Male"", ""dob"": ""07.01.2003"", ""phone"": ""9815831819"", ""visit_date"": ""2026-10-18"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1014"", ""full_name"": ""Rahul Menon"", ""gender"": ""F"", ""dob"": ""1969-03-26"", ""phone"": ""9857553014"", ""visit_date"": ""2026-10-15"", ""department"": """", ""fee_paid"": ""850""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1023"", ""full_name"": ""Vikram Iyer"", ""gender"": ""M"", ""dob"": ""17-05-1968"", ""phone"": ""9859555330"", ""visit_date"": ""2026/10/05"", ""department"": """", ""fee_paid"": ""850""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1034"", ""full_name"": ""Lakshmi Menon"", ""gender"": """", ""dob"": ""03.02.1976"", ""phone"": ""9879967676"", ""visit_date"": ""08.10.2026"", ""department"": """", ""fee_paid"": ""\u20b9 850""}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1052"", ""full_name"": ""Mohammed Nair"", ""gender"": ""Female"", ""dob"": ""18-Mar-1985"", ""phone"": ""9814380847"", ""visit_date"": ""23.10.2026"", ""department"": """", ""fee_paid"": ""600.00""}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1057"", ""full_name"": ""Anitha Sharma"", ""gender"": ""M"", ""dob"": ""1999/08/28"", ""phone"": ""9810154493"", ""visit_date"": ""2026/10/18"", ""department"": """", ""fee_paid"": ""1,500.00""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1058"", ""full_name"": ""Meera Menon"", ""gender"": ""F"", ""dob"": ""24-Dec-1976"", ""phone"": ""9848658617"", ""visit_date"": ""2026/10/23"", ""department"": """", ""fee_paid"": ""\u20b9 1500""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1072"", ""full_name"": ""Sneha Nair"", ""gender"": ""M"", ""dob"": ""26-04-1971"", ""phone"": ""9863339667"", ""visit_date"": ""26-Oct-2026"", ""department"": """", ""fee_paid"": ""1200.5""}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1073"", ""full_name"": ""Anitha Menon"", ""gender"": ""f"", ""dob"": ""28.02.1995"", ""phone"": ""9895704631"", ""visit_date"": ""04-10-2026"", ""department"": """", ""fee_paid"": ""1,500.00""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1077"", ""full_name"": ""Reddy, Suresh"", ""gender"": ""f"", ""dob"": """", ""phone"": ""9854762841"", ""visit_date"": ""05-Oct-2026"", ""department"": """", ""fee_paid"": ""\u20b9 1500""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1086"", ""full_name"": ""Vikram Kumar"", ""gender"": ""f"", ""dob"": """", ""phone"": ""9846677730"", ""visit_date"": ""10.10.2026"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1092"", ""full_name"": ""Anitha Reddy"", ""gender"": ""Female"", ""dob"": ""1988-07-03"", ""phone"": ""9851644346"", ""visit_date"": ""08.10.2026"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1157"", ""full_name"": ""Vikram Menon"", ""gender"": """", ""dob"": ""1997/05/29"", ""phone"": ""9852980983"", ""visit_date"": ""12.10.2026"", ""department"": """", ""fee_paid"": ""\u20b9 600""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1002"", ""full_name"": ""Meera Sharma"", ""gender"": ""M"", ""dob"": ""1970-12-11"", ""phone"": ""9870242778"", ""visit_date"": ""2026/10/17"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""1065"", ""full_name"": ""Lakshmi Iyer"", ""gender"": ""M"", ""dob"": ""22-Feb-1985"", ""phone"": ""9863795149"", ""visit_date"": ""2026/10/30"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""1001"", ""full_name"": ""Ravi Rao"", ""gender"": ""F"", ""dob"": ""1998-01-14"", ""phone"": """", ""visit_date"": ""2026-10-14"", ""department"": """", ""fee_paid"": """"}",MISSING_DEPARTMENT
+"{""patient_id"": ""P1052"", ""full_name"": ""Mohammed Nair"", ""gender"": ""Female"", ""dob"": ""18-Mar-1985"", ""phone"": ""9814380847"", ""visit_date"": ""23.10.2026"", ""department"": """", ""fee_paid"": ""600.00""}",MISSING_DEPARTMENT
+"{""patient_id"": ""1034"", ""full_name"": ""Lakshmi Menon"", ""gender"": """", ""dob"": ""03.02.1976"", ""phone"": ""9879967676"", ""visit_date"": ""08.10.2026"", ""department"": """", ""fee_paid"": ""\u20b9 850""}",MISSING_DEPARTMENT
+MALFORMED_ROW_ONLY_TWO_COLS|bad,WRONG_COLUMN_COUNT_2
+P9999|Broken|M|1990-01-01|999|2026-10-01|ENT|500|EXTRA_COL1|EXTRA_COL2,WRONG_COLUMN_COUNT_10
+|||||||,BLANK_ROW
+BAD_ID|MissingCols|M|1992-05-05,WRONG_COLUMN_COUNT_4
+P9998;semicolon;delimited;row,WRONG_COLUMN_COUNT_1

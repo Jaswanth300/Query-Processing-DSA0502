@@ -1,0 +1,16 @@
+{
+  "before": {
+    "completeness_pct": 88.4,
+    "iso_date_validity_pct": 15.9,
+    "duplicate_rate_pct": 5.9,
+    "lab_exact_id_match_pct": 41.0,
+    "xml_total_present_pct": 86.0
+  },
+  "after": {
+    "completeness_pct": 100.0,
+    "iso_date_validity_pct": 100.0,
+    "duplicate_rate_pct": 0.0,
+    "lab_canonical_id_match_pct": 61.1,
+    "xml_total_reconciled_pct": 100.0
+  }
+}
