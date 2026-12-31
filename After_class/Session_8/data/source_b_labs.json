@@ -1,0 +1,3300 @@
+[
+  {
+    "lab_report_id": "LR-202610-0001",
+    "patient_ref": "1052",
+    "collected_at": "2026-10-21T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 73.65,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 118.18,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 16.8,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": ""
+  },
+  {
+    "lab_report_id": "LR-202610-0002",
+    "patient_ref": "P1055",
+    "collected_at": "2026-10-16T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 18.27,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0003",
+    "patient_ref": "P1027",
+    "collected_at": "2026-10-14T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 103.74,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 177.78,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 12.35,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0004",
+    "patient_ref": "P1056",
+    "collected_at": "2026-10-08T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.62,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.38,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0005",
+    "patient_ref": "P1156",
+    "collected_at": "2026-10-20T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 76.84,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.41,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0006",
+    "patient_ref": "1004",
+    "collected_at": "2026-10-19T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 169.21,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.55,
+        "unit": "mIU/L",
+        "ref_range": null
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0007",
+    "patient_ref": "1011",
+    "collected_at": "2026-10-18T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 75.56,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.19,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0008",
+    "patient_ref": "P1017",
+    "collected_at": "2026-10-24T10:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 177.58,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL"
+  },
+  {
+    "lab_report_id": "LR-202610-0009",
+    "patient_ref": "1036",
+    "collected_at": "2026-10-16T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.53,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 111.82,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 86.27,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 19.32,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0010",
+    "patient_ref": "1128",
+    "collected_at": "2026-10-12T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 103.53,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 96.34,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": null
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0011",
+    "patient_ref": "P1010",
+    "collected_at": "2026-10-17T08:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.4,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0012",
+    "patient_ref": "1133",
+    "collected_at": "2026-10-03T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 199.65,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS"
+  },
+  {
+    "lab_report_id": "LR-202610-0013",
+    "patient_ref": "P1052",
+    "collected_at": "2026-10-08T10:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 162.11,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 119.48,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0014",
+    "patient_ref": "P1007",
+    "collected_at": "2026-10-28T12:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0015",
+    "patient_ref": "P1061",
+    "collected_at": "2026-10-15T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 14.18,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": ""
+  },
+  {
+    "lab_report_id": "LR-202610-0016",
+    "patient_ref": "1035",
+    "collected_at": "2026-10-09T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 19.22,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0017",
+    "patient_ref": "P1084",
+    "collected_at": "2026-10-11T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 17.45,
+        "unit": "g/dL",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0018",
+    "patient_ref": "P1054",
+    "collected_at": "2026-10-13T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.18,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 124.81,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.36,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0019",
+    "patient_ref": "1067",
+    "collected_at": "2026-10-04T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 170.5,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0020",
+    "patient_ref": "P1036",
+    "collected_at": "2026-10-27T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 82.24,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 15.73,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0021",
+    "patient_ref": "1051",
+    "collected_at": "2026-10-16T08:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 19.02,
+        "unit": "g/dL",
+        "ref_range": null
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 86.54,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0022",
+    "patient_ref": "P1045",
+    "collected_at": "2026-10-05T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 76.8,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 10.96,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0023",
+    "patient_ref": "P1135",
+    "collected_at": "2026-10-16T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 144.12,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0024",
+    "patient_ref": "P1100",
+    "collected_at": "2026-10-09T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 17.42,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 109.42,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": ""
+  },
+  {
+    "lab_report_id": "LR-202610-0025",
+    "patient_ref": "P1057",
+    "collected_at": "2026-10-07T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 112.84,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 10.66,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.73,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0026",
+    "patient_ref": "P1126",
+    "collected_at": "2026-10-26T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 56.05,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 11.59,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL"
+  },
+  {
+    "lab_report_id": "LR-202610-0027",
+    "patient_ref": "1151",
+    "collected_at": "2026-10-13T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.92,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0028",
+    "patient_ref": "P1083",
+    "collected_at": "2026-10-23T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 171.3,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.85,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 82.68,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 12.03,
+        "unit": "g/dL",
+        "ref_range": null
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0029",
+    "patient_ref": "P1146",
+    "collected_at": "2026-10-21T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 65.92,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.52,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 11.21,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS"
+  },
+  {
+    "lab_report_id": "LR-202610-0030",
+    "patient_ref": "P1054",
+    "collected_at": "2026-10-27T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 11.92,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 143.06,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0031",
+    "patient_ref": "P1058",
+    "collected_at": "2026-10-04T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0032",
+    "patient_ref": "P1097",
+    "collected_at": "2026-10-01T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.95,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0033",
+    "patient_ref": "P1112",
+    "collected_at": "2026-10-27T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 106.9,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 12.98,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL"
+  },
+  {
+    "lab_report_id": "LR-202610-0034",
+    "patient_ref": "P1001",
+    "collected_at": "2026-10-12T10:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 76.57,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.22,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.15,
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 120.77,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS"
+  },
+  {
+    "lab_report_id": "LR-202610-0035",
+    "patient_ref": "P1113",
+    "collected_at": "2026-10-14T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 226.07,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.92,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0036",
+    "patient_ref": "P1122",
+    "collected_at": "2026-10-14T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.17,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 16.08,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 68.19,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 204.33,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0037",
+    "patient_ref": "1038",
+    "collected_at": "2026-10-04T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 15.45,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 218.9,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 97.42,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0038",
+    "patient_ref": "P1151",
+    "collected_at": "2026-10-14T12:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 18.34,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0039",
+    "patient_ref": "1147",
+    "collected_at": "2026-10-11T11:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.93,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0040",
+    "patient_ref": "1069",
+    "collected_at": "2026-10-24T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.99,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 72.07,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 199.72,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0041",
+    "patient_ref": "P1049",
+    "collected_at": "2026-10-23T11:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.49,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 18.45,
+        "unit": "g/dL",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 207.61,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 88.18,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0042",
+    "patient_ref": "P1119",
+    "collected_at": "2026-10-28T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 97.88,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0043",
+    "patient_ref": "P1089",
+    "collected_at": "2026-10-28T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": null
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0044",
+    "patient_ref": "1058",
+    "collected_at": "2026-10-12T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 16.32,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 136.93,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 85.88,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0045",
+    "patient_ref": "1078",
+    "collected_at": "2026-10-02T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 11.39,
+        "unit": "g/dL",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 181.84,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 106.13,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 0.96,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0046",
+    "patient_ref": "1036",
+    "collected_at": "2026-10-22T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 0.47,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 69.39,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 167.64,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0047",
+    "patient_ref": "1044",
+    "collected_at": "2026-10-11T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.49,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 18.75,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0048",
+    "patient_ref": "P1079",
+    "collected_at": "2026-10-22T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 0.82,
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 173.76,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 69.72,
+        "unit": "mg/dL",
+        "ref_range": null
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0049",
+    "patient_ref": "1014",
+    "collected_at": "2026-10-25T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 96.14,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 138.4,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0050",
+    "patient_ref": "P1046",
+    "collected_at": "2026-10-25T10:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 198.0,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0051",
+    "patient_ref": "P1023",
+    "collected_at": "2026-10-08T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 122.98,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.59,
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0052",
+    "patient_ref": "P1099",
+    "collected_at": "2026-10-05T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.06,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 141.27,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0053",
+    "patient_ref": "P1049",
+    "collected_at": "2026-10-01T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 125.43,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0054",
+    "patient_ref": "1094",
+    "collected_at": "2026-10-22T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.12,
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 151.85,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 14.74,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 100.44,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0055",
+    "patient_ref": "1160",
+    "collected_at": "2026-10-07T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": null
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.17,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 123.02,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 58.78,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0056",
+    "patient_ref": "1004",
+    "collected_at": "2026-10-04T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 101.43,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 12.82,
+        "unit": "g/dL",
+        "ref_range": null
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.06,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 186.69,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL"
+  },
+  {
+    "lab_report_id": "LR-202610-0057",
+    "patient_ref": "1036",
+    "collected_at": "2026-10-26T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 0.72,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 84.25,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 147.69,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0058",
+    "patient_ref": "P1043",
+    "collected_at": "2026-10-20T08:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 14.82,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 99.1,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0059",
+    "patient_ref": "P1034",
+    "collected_at": "2026-10-01T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 104.49,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0060",
+    "patient_ref": "P1145",
+    "collected_at": "2026-10-22T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 129.31,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0061",
+    "patient_ref": "1143",
+    "collected_at": "2026-10-28T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 11.84,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL"
+  },
+  {
+    "lab_report_id": "LR-202610-0062",
+    "patient_ref": "P1126",
+    "collected_at": "2026-10-11T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.86,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 107.79,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0063",
+    "patient_ref": "P1005",
+    "collected_at": "2026-10-21T12:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 17.64,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0064",
+    "patient_ref": "1117",
+    "collected_at": "2026-10-20T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 79.4,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0065",
+    "patient_ref": "P1116",
+    "collected_at": "2026-10-18T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.03,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0066",
+    "patient_ref": "5047",
+    "collected_at": "2026-10-07T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 122.25,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 12.37,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0067",
+    "patient_ref": "5048",
+    "collected_at": "2026-10-16T08:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 174.97,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0068",
+    "patient_ref": "5567",
+    "collected_at": "2026-10-10T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.7,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 15.97,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 149.31,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0069",
+    "patient_ref": "5617",
+    "collected_at": "2026-10-23T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.99,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 186.1,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 19.17,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0070",
+    "patient_ref": "P5361",
+    "collected_at": "2026-10-25T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 70.09,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.02,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 188.54,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0071",
+    "patient_ref": "P5464",
+    "collected_at": "2026-10-14T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 202.78,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 10.83,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": ""
+  },
+  {
+    "lab_report_id": "LR-202610-0072",
+    "patient_ref": "P5762",
+    "collected_at": "2026-10-19T12:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 123.98,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 3.24,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 164.86,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 15.49,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0073",
+    "patient_ref": "5727",
+    "collected_at": "2026-10-19T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 184.69,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS"
+  },
+  {
+    "lab_report_id": "LR-202610-0074",
+    "patient_ref": "P5725",
+    "collected_at": "2026-10-11T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 15.37,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.1,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0075",
+    "patient_ref": "5771",
+    "collected_at": "2026-10-20T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 14.48,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0076",
+    "patient_ref": "5699",
+    "collected_at": "2026-10-17T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 193.01,
+        "unit": "mg/dL",
+        "ref_range": null
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0077",
+    "patient_ref": "P5457",
+    "collected_at": "2026-10-21T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 199.62,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0078",
+    "patient_ref": "P5793",
+    "collected_at": "2026-10-25T14:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 105.54,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-14",
+      "name": "Dr. P. Lakshmi",
+      "department": "Paediatrics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0079",
+    "patient_ref": "5074",
+    "collected_at": "2026-10-06T12:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 101.08,
+        "unit": "mg/dL",
+        "ref_range": null
+      }
+    ],
+    "status": ""
+  },
+  {
+    "lab_report_id": "LR-202610-0080",
+    "patient_ref": "P5842",
+    "collected_at": "2026-10-12T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 148.19,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": "pending",
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0081",
+    "patient_ref": "P5703",
+    "collected_at": "2026-10-10T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 100.13,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 108.65,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.58,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0082",
+    "patient_ref": "P5569",
+    "collected_at": "2026-10-24T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 222.9,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0083",
+    "patient_ref": "5662",
+    "collected_at": "2026-10-25T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 73.82,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 15.59,
+        "unit": "g/dL",
+        "ref_range": null
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0084",
+    "patient_ref": "P5075",
+    "collected_at": "2026-10-22T12:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.67,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 134.21,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 90.25,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0085",
+    "patient_ref": "P5580",
+    "collected_at": "2026-10-21T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 106.21,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 13.69,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 160.31,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.4,
+        "unit": "mIU/L",
+        "ref_range": null
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0086",
+    "patient_ref": "5880",
+    "collected_at": "2026-10-01T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 0.65,
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0087",
+    "patient_ref": "P5605",
+    "collected_at": "2026-10-22T11:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 125.92,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.57,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 14.03,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0088",
+    "patient_ref": "P5776",
+    "collected_at": "2026-10-08T15:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 102.49,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 2.39,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "FINAL"
+  },
+  {
+    "lab_report_id": "LR-202610-0089",
+    "patient_ref": "P5379",
+    "collected_at": "2026-10-19T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 101.35,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": "pending",
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 1.49,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-12",
+      "name": "Dr. R. Krishnan",
+      "department": "ENT"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0090",
+    "patient_ref": "P5670",
+    "collected_at": "2026-10-12T13:30:00+05:30",
+    "tests": [
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.2,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0091",
+    "patient_ref": "5909",
+    "collected_at": "2026-10-27T09:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 164.95,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 11.84,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0092",
+    "patient_ref": "P5831",
+    "collected_at": "2026-10-13T17:30:00+05:30",
+    "tests": [
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 151.06,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      },
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 97.76,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      },
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": 18.55,
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 4.27,
+        "unit": "mIU/L",
+        "ref_range": {
+          "low": 0.4,
+          "high": 4.0
+        }
+      }
+    ],
+    "status": "",
+    "ordered_by": {
+      "doctor_id": "D-11",
+      "name": "Dr. S. Meena",
+      "department": "Cardiology"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0093",
+    "patient_ref": "5900",
+    "collected_at": "2026-10-06T11:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 125.99,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 70.0,
+          "high": 110.0
+        }
+      }
+    ],
+    "status": "IN_PROGRESS",
+    "ordered_by": {
+      "doctor_id": "D-13",
+      "name": "Dr. A. Nair",
+      "department": "Orthopaedics"
+    }
+  },
+  {
+    "lab_report_id": "LR-202610-0094",
+    "patient_ref": "P5814",
+    "collected_at": "2026-10-27T10:30:00+05:30",
+    "tests": [
+      {
+        "code": "GLU-F",
+        "name": "Fasting Glucose",
+        "value": 98.06,
+        "unit": "mg/dL",
+        "ref_range": null
+      },
+      {
+        "code": "TSH",
+        "name": "Thyroid Stimulating Hormone",
+        "value": 0.89,
+        "unit": "mIU/L",
+        "ref_range": null
+      },
+      {
+        "code": "CHOL",
+        "name": "Total Cholesterol",
+        "value": 217.85,
+        "unit": "mg/dL",
+        "ref_range": {
+          "low": 120.0,
+          "high": 200.0
+        }
+      }
+    ],
+    "status": ""
+  },
+  {
+    "lab_report_id": "LR-202610-0095",
+    "patient_ref": "5488",
+    "collected_at": "2026-10-20T16:30:00+05:30",
+    "tests": [
+      {
+        "code": "HB",
+        "name": "Haemoglobin",
+        "value": "pending",
+        "unit": "g/dL",
+        "ref_range": {
+          "low": 13.0,
+          "high": 17.0
+        }
+      }
+    ],
+    "status": "FINAL",
+    "ordered_by": {
+      "doctor_id": "D-15",
+      "name": "Dr. V. Sundar",
+      "department": "General Medicine"
+    }
+  },
+  {
+    "lab_report_id": "LR-BAD-1",
+    "patient_ref": null,
+    "tests": "not-a-list"
+  },
+  {
+    "lab_report_id": "",
+    "tests": []
+  },
+  {
+    "patient_ref": "P1001",
+    "collected_at": "invalid-date",
+    "tests": [
+      {
+        "code": "HB"
+      }
+    ]
+  },
+  {
+    "lab_report_id": "LR-BAD-4",
+    "tests": null,
+    "status": 12345
+  },
+  {
+    "corrupt": true
+  }
+]
