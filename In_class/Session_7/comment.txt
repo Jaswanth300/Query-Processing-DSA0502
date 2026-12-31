@@ -1,0 +1,1 @@
+During the Book Reading activity in our group of 4, we read and discussed how Python connects to SQLite, MySQL, and PostgreSQL databases and how tables are created and queried.

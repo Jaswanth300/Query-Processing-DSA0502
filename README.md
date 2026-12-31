@@ -22,7 +22,8 @@ Query - DSA0502/
 │   ├── Session_3/                  # Assignment-1 / Task-1 MCQs (DOCX, PDF)
 │   ├── Session_4/                  # Assignment-2 / Task-2 MCQs (DOCX, PDF)
 │   ├── Session_5/                  # Task-3 MCQs: Q10–Q15 (DOCX, PDF)
-│   └── Session_6/                  # Task-3 MCQs: Q16–Q20 (DOCX, PDF)
+│   ├── Session_6/                  # Task-3 MCQs: Q16–Q20 (DOCX, PDF)
+│   └── Session_7/                  # Task-4 MCQs: Q21–Q25 (DOCX, PDF)
 └── CO1_Assignment/                 # Reference CO1 assignment brief from portal
 ```
 
@@ -38,3 +39,4 @@ Query - DSA0502/
 | After Class | Session 4 | Assignment-2 (Task-2: Python & Machine-Readable Data MCQs, Q6–Q10) | `After_class/Session_4/Session4_After_Class_Assignment2.pdf` |
 | After Class | Session 5 | Task-3: MCQs (Q10–Q15) | `After_class/Session_5/Session5_After_Class_Task3.pdf` |
 | After Class | Session 6 | Task-3: MCQs (Q16–Q20) | `After_class/Session_6/Session6_After_Class_Task3.pdf` |
+| After Class | Session 7 | Task-4: MCQs (Q21–Q25) | `After_class/Session_7/Session7_After_Class_Task4.pdf` |

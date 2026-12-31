@@ -1,0 +1,1 @@
+We have reviewed the assigned material on Python SQL libraries (SQLite, MySQL, PostgreSQL), table creation, and revised scikit-learn preprocessing concepts including mean and standard deviation.
