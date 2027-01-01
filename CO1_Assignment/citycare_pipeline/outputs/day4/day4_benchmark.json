@@ -1,6 +1,6 @@
 {
   "d1_original_json_load_error": "JSONDecodeError: Extra data: line 2 column 1 (char 358)",
-  "d2_streaming_time_ms": 1610.2,
+  "d2_streaming_time_ms": 1476.82,
   "d2_streaming_peak_kb": 435.67,
   "d3_summary": {
     "total_lines": 20000,
