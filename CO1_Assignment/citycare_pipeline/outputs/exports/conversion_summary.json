@@ -5,9 +5,9 @@
     "dispensing_report.xml": 7924
   },
   "avg_parse_ms": {
-    "CSV": 0.2579,
-    "JSON": 0.449,
-    "XML": 0.1409
+    "CSV": 0.268,
+    "JSON": 0.4223,
+    "XML": 0.1583
   },
   "roundtrip_identical": true
 }

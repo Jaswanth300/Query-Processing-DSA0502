@@ -1,0 +1,329 @@
+=== Task 1: python3 seed_profile.py ===
+patient_id   | missing=0 | distinct=5
+full_name    | missing=1 | distinct=4
+gender       | missing=0 | distinct=5
+dob          | missing=1 | distinct=4
+phone        | missing=1 | distinct=4
+visit_date   | missing=0 | distinct=5
+department   | missing=0 | distinct=5
+fee_paid     | missing=1 | distinct=5
+
+=== Task 2: python3 setup_project.py && python3 env_check.py ===
+Verified 9 project directories under /home/jaswanth/JASWANTH/COLLEGE/Query - DSA0502/CO1_Assignment/citycare_pipeline:
+  - data/raw
+  - data/staged
+  - data/curated
+  - outputs/csv
+  - outputs/json
+  - outputs/xml
+  - outputs/exports
+  - outputs/day4
+  - logs
+Python version: 3.14.10
+  [OK] csv
+  [OK] json
+  [OK] xml.etree.ElementTree
+  [OK] sqlite3
+  [OK] datetime
+  [OK] re
+  [OK] logging
+  [OK] unittest
+
+=== Task 3: python3 utils.py ===
+=== Task 3 Utility Demonstration ===
+
+[normalise_gender]
+  'M'                  -> 'M'
+  'Female'             -> 'F'
+  'f'                  -> 'F'
+  'male'               -> 'M'
+  ''                   -> None
+
+[parse_date]
+  '14/03/1985'         -> '1985-03-14'
+  '2026-10-03'         -> '2026-10-03'
+  '05-Oct-2026'        -> '2026-10-05'
+  '31-12-1999'         -> '1999-12-31'
+  'bad-date'           -> None
+
+[clean_phone]
+  '98400 56789'        -> '9840056789'
+  '+91-9840012345'     -> '9840012345'
+  '9791123456'         -> '9791123456'
+  ''                   -> None
+  '12345'              -> None
+
+[parse_amount]
+  '1,200.50'           -> 1200.5
+  '₹ 1500'             -> 1500.0
+  '850'                -> 850.0
+  'NA'                 -> None
+  '-50'                -> None
+
+[standardise_name]
+  '"Ravi Kumar"'       -> '"Ravi Kumar"'
+  'Mohammed, Irfan'    -> 'Irfan Mohammed'
+  'anitha s'           -> 'Anitha S'
+  ''                   -> None
+  '  karthik  r '      -> 'Karthik R'
+
+=== Task 4: python3 experiment_timing.py ===
+Total values: 150 | Parsed: 119 | Unparseable: 31
+5-run timings (ms): [9.8351, 5.4695, 5.2028, 5.3854, 5.1937]
+Average time: 6.2173 ms
+
+=== Task 5: python3 generate_data.py --include-day4 ===
+Generated raw datasets in /home/jaswanth/JASWANTH/COLLEGE/Query - DSA0502/CO1_Assignment/citycare_pipeline/data/raw (seed=42, day4=True)
+
+=== Task 6: python3 wellformed_demo.py ===
+=== Task 6: Parse Failure Demonstration ===
+[CSV]  Error: unexpected end of data
+[JSON] JSONDecodeError: Illegal trailing comma before end of object: line 1 column 41 (char 40)
+[XML]  ParseError: mismatched tag: line 1, column 41
+
+=== Task 7: python3 csv_wrangler.py ===
+=== Task 7: CSV Wrangler Summary ===
+{
+  "input_rows": 207,
+  "clean_rows": 174,
+  "rejected_rows": 24,
+  "duplicates_removed": 9,
+  "reconciled": true,
+  "unique_patients": 149,
+  "missing_counts": {
+    "phone": 18,
+    "department": 19,
+    "fee_paid": 72,
+    "dob": 30,
+    "gender": 18
+  },
+  "top_departments": [
+    [
+      "Cardiology",
+      41
+    ],
+    [
+      "Paediatrics",
+      38
+    ],
+    [
+      "General Medicine",
+      37
+    ],
+    [
+      "Orthopaedics",
+      36
+    ],
+    [
+      "ENT",
+      31
+    ]
+  ],
+  "dept_fees": {
+    "Cardiology": 19701.0,
+    "ENT": 18002.0,
+    "General Medicine": 26701.5,
+    "Orthopaedics": 21652.5,
+    "Paediatrics": 23351.0
+  }
+}
+
+=== Task 8: python3 json_wrangler.py ===
+=== Task 8: JSON Wrangler Summary ===
+{
+  "total_reports": 100,
+  "flattened_tests": 219,
+  "exceptions": 5,
+  "key_paths": {
+    "collected_at": [
+      "str"
+    ],
+    "corrupt": [
+      "bool"
+    ],
+    "lab_report_id": [
+      "str"
+    ],
+    "ordered_by": [
+      "dict"
+    ],
+    "ordered_by.department": [
+      "str"
+    ],
+    "ordered_by.doctor_id": [
+      "str"
+    ],
+    "ordered_by.name": [
+      "str"
+    ],
+    "patient_ref": [
+      "NoneType",
+      "str"
+    ],
+    "status": [
+      "int",
+      "str"
+    ],
+    "tests": [
+      "NoneType",
+      "list",
+      "str"
+    ],
+    "tests[].code": [
+      "str"
+    ],
+    "tests[].name": [
+      "str"
+    ],
+    "tests[].ref_range": [
+      "NoneType",
+      "dict"
+    ],
+    "tests[].ref_range.high": [
+      "float"
+    ],
+    "tests[].ref_range.low": [
+      "float"
+    ],
+    "tests[].unit": [
+      "str"
+    ],
+    "tests[].value": [
+      "float",
+      "str"
+    ]
+  },
+  "flag_rates": {
+    "CHOL": {
+      "NORMAL": 60.7,
+      "UNKNOWN": 18.0,
+      "LOW": 11.5,
+      "HIGH": 9.8
+    },
+    "GLU-F": {
+      "UNKNOWN": 24.5,
+      "NORMAL": 53.1,
+      "HIGH": 12.2,
+      "LOW": 10.2
+    },
+    "HB": {
+      "HIGH": 16.1,
+      "LOW": 19.6,
+      "NORMAL": 35.7,
+      "UNKNOWN": 28.6
+    },
+    "TSH": {
+      "NORMAL": 49.1,
+      "HIGH": 13.2,
+      "UNKNOWN": 37.7
+    }
+  }
+}
+
+=== Task 9: python3 xml_wrangler.py ===
+=== Task 9: XML Wrangler Summary ===
+{
+  "total_dispenses_in": 100,
+  "clean_dispenses_out": 94,
+  "clean_items_out": 280,
+  "issues_logged": 34,
+  "total_mismatches": 17,
+  "largest_discrepancy": 116.25,
+  "malformed_parse_error": "ParseError: mismatched tag: line 1, column 42"
+}
+
+=== Task 10: python3 schema.py ===
+=== Task 10: Schema Constraint Violation Tests ===
+  [Duplicate PK (PATIENT)] -> sqlite3.IntegrityError: UNIQUE constraint failed: PATIENT.patient_id
+  [Invalid gender CHECK] -> sqlite3.IntegrityError: CHECK constraint failed: gender IN ('M', 'F', 'O', 'U')
+  [FK violation (VISIT unknown patient)] -> sqlite3.IntegrityError: FOREIGN KEY constraint failed
+  [Negative fee CHECK] -> sqlite3.IntegrityError: CHECK constraint failed: fee_amount IS NULL OR fee_amount >= 0
+  [Zero quantity CHECK (RX_ITEM)] -> sqlite3.IntegrityError: CHECK constraint failed: quantity > 0
+
+=== Task 11: python3 integrate.py && python3 convert.py ===
+=== Task 11: Integration Summary ===
+{
+  "patients_loaded": 149,
+  "visits_loaded": 174,
+  "lab_reports_loaded": 58,
+  "lab_results_loaded": 132,
+  "prescriptions_loaded": 61,
+  "rx_items_loaded": 191,
+  "lab_linkage": {
+    "matched": 57,
+    "orphan": 87,
+    "ambiguous": 1
+  },
+  "rx_linkage": {
+    "matched": 61,
+    "orphan": 33,
+    "ambiguous": 0
+  }
+}
+=== Task 11: Conversion & Round-Trip Summary ===
+{
+  "file_sizes_bytes": {
+    "patient_summary.json": 74740,
+    "visits_flat.csv": 8565,
+    "dispensing_report.xml": 7924
+  },
+  "avg_parse_ms": {
+    "CSV": 0.268,
+    "JSON": 0.4223,
+    "XML": 0.1583
+  },
+  "roundtrip_identical": true
+}
+
+=== Task 12: python3 quality_report.py && python3 test_pipeline.py ===
+=== Task 12: Before vs After Quality Metrics ===
+{
+  "before": {
+    "completeness_pct": 88.4,
+    "iso_date_validity_pct": 15.9,
+    "duplicate_rate_pct": 5.9,
+    "lab_exact_id_match_pct": 41.0,
+    "xml_total_present_pct": 86.0
+  },
+  "after": {
+    "completeness_pct": 100.0,
+    "iso_date_validity_pct": 100.0,
+    "duplicate_rate_pct": 0.0,
+    "lab_canonical_id_match_pct": 61.1,
+    "xml_total_reconciled_pct": 100.0
+  }
+}
+test_01_normalise_gender (__main__.CityCarePipelineTests.test_01_normalise_gender) ... ok
+test_02_parse_date_mixed (__main__.CityCarePipelineTests.test_02_parse_date_mixed) ... ok
+test_03_clean_phone (__main__.CityCarePipelineTests.test_03_clean_phone) ... ok
+test_04_parse_amount (__main__.CityCarePipelineTests.test_04_parse_amount) ... ok
+test_05_standardise_name_and_pid (__main__.CityCarePipelineTests.test_05_standardise_name_and_pid) ... ok
+test_06_csv_reconciliation (__main__.CityCarePipelineTests.test_06_csv_reconciliation) ... ok
+test_07_json_flattening_and_flags (__main__.CityCarePipelineTests.test_07_json_flattening_and_flags) ... ok
+test_08_xml_clean_and_items (__main__.CityCarePipelineTests.test_08_xml_clean_and_items) ... ok
+test_09_sqlite_schema_constraints (__main__.CityCarePipelineTests.test_09_sqlite_schema_constraints) ... ok
+test_10_integrated_db_populated (__main__.CityCarePipelineTests.test_10_integrated_db_populated) ... ok
+test_11_exports_exist_and_valid (__main__.CityCarePipelineTests.test_11_exports_exist_and_valid) ... ok
+test_12_patient_summary_nested_json (__main__.CityCarePipelineTests.test_12_patient_summary_nested_json) ... ok
+test_13_negative_malformed_json (__main__.CityCarePipelineTests.test_13_negative_malformed_json) ... ok
+test_14_negative_malformed_xml (__main__.CityCarePipelineTests.test_14_negative_malformed_xml) ... ok
+test_15_negative_amounts_and_dates (__main__.CityCarePipelineTests.test_15_negative_amounts_and_dates) ... ok
+test_16_negative_invalid_phone_and_gender (__main__.CityCarePipelineTests.test_16_negative_invalid_phone_and_gender) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.032s
+
+OK
+
+=== Day-4: python3 day4_eval.py ===
+=== Day-4 D1/D2 Benchmark ===
+{
+  "d1_original_json_load_error": "JSONDecodeError: Extra data: line 2 column 1 (char 358)",
+  "d2_streaming_time_ms": 1610.2,
+  "d2_streaming_peak_kb": 435.67,
+  "d3_summary": {
+    "total_lines": 20000,
+    "accepted": 19900,
+    "rejected": 100
+  }
+}
