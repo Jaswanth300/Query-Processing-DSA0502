@@ -1,0 +1,1 @@
+We have reviewed T1 pp. 210–214 and the MySQL documentation on INSERT statements and table constraints, along with the Pandas pivot table and DataFrame styling exercises.

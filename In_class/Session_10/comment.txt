@@ -1,0 +1,1 @@
+During the group discussion of 4, we discussed MySQL INSERT constraints and walked through building a multi-level Pandas pivot table (by region, manager, and salesman) and conditional styling to highlight negative and positive values.
