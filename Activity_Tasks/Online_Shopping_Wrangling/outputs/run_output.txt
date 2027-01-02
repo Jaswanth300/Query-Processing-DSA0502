@@ -1,0 +1,92 @@
+=== Unified Online Shopping Wrangled Output ===
+{
+  "summary": {
+    "unique_customers": 4,
+    "total_clean_purchases": 5,
+    "duplicates_removed": 1,
+    "feedback_entries": 3
+  },
+  "customers": [
+    {
+      "customer_id": "C101",
+      "name": "Ananya Rao",
+      "email": "ananya@mail.com",
+      "phone": "9840011223"
+    },
+    {
+      "customer_id": "C102",
+      "name": "Karthik M",
+      "email": null,
+      "phone": "9840022334"
+    },
+    {
+      "customer_id": "C103",
+      "name": "Vikram Sharma",
+      "email": "vikram@mail.com",
+      "phone": "9791133445"
+    },
+    {
+      "customer_id": "C104",
+      "name": "Meera Nair",
+      "email": "meera@mail.com",
+      "phone": null
+    }
+  ],
+  "purchases": [
+    {
+      "customer_id": "C101",
+      "source": "Website (CSV)",
+      "date": "2026-12-14",
+      "product": "Wireless Mouse",
+      "amount_inr": 1299.0
+    },
+    {
+      "customer_id": "C102",
+      "source": "Website (CSV)",
+      "date": "2026-12-15",
+      "product": "USB-C Hub",
+      "amount_inr": 899.0
+    },
+    {
+      "customer_id": "C103",
+      "source": "Website (CSV)",
+      "date": "2026-12-16",
+      "product": "Laptop Stand",
+      "amount_inr": null
+    },
+    {
+      "customer_id": "C101",
+      "source": "Mobile App (JSON)",
+      "date": "2026-12-18",
+      "product": "Keyboard",
+      "amount_inr": 2499.0
+    },
+    {
+      "customer_id": "C104",
+      "source": "Mobile App (JSON)",
+      "date": "2026-12-19",
+      "product": "Webcam",
+      "amount_inr": 1799.0
+    }
+  ],
+  "feedbacks": [
+    {
+      "customer_id": "C101",
+      "date": "2026-12-19",
+      "rating": 5,
+      "comment": "Fast delivery"
+    },
+    {
+      "customer_id": "C102",
+      "date": "2026-12-19",
+      "rating": 4,
+      "comment": "Good packaging"
+    },
+    {
+      "customer_id": "C103",
+      "date": "2026-12-20",
+      "rating": null,
+      "comment": null
+    }
+  ]
+}

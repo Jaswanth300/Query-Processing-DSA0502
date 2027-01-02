@@ -1,0 +1,5 @@
+customer_id,name,email,phone,purchase_date,product,amount
+C101,"Ananya Rao",ananya@mail.com,98400 11223,14/12/2026,Wireless Mouse,"1,299.00"
+C102,Karthik M,,9840022334,2026-12-15,USB-C Hub,899
+C101,"Ananya Rao",ananya@mail.com,98400 11223,14/12/2026,Wireless Mouse,"1,299.00"
+C103,"Sharma, Vikram",vikram@mail.com,9791133445,16-Dec-2026,Laptop Stand,NA

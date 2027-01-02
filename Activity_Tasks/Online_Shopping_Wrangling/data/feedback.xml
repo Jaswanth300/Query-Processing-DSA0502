@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feedbacks>
+  <entry customer_id="C101" date="2026-12-19"><rating>5</rating><comment>Fast delivery</comment></entry>
+  <entry customer_id="102" date="19.12.2026"><rating>4</rating><comment>Good packaging</comment></entry>
+  <entry customer_id="C103" date="2026-12-20"><rating>pending</rating><comment></comment></entry>
+</feedbacks>

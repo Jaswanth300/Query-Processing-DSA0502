@@ -1,0 +1,28 @@
+[
+  {
+    "cust_ref": "101",
+    "full_name": "ananya rao",
+    "contact": {
+      "phone": "+91-9840011223",
+      "email": "ANANYA@MAIL.COM"
+    },
+    "order": {
+      "item": "Keyboard",
+      "price": "2499 INR",
+      "date": "2026-12-18"
+    }
+  },
+  {
+    "cust_ref": "C104",
+    "full_name": "Meera Nair",
+    "contact": {
+      "phone": null,
+      "email": "meera@mail.com"
+    },
+    "order": {
+      "item": "Webcam",
+      "price": 1799,
+      "date": "19/12/2026"
+    }
+  }
+]
