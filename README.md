@@ -42,4 +42,6 @@ Query - DSA0502/
 | After Class | Session 6 | Task-3: MCQs (Q16–Q20) | `After_class/Session_6/Session6_After_Class_Task3.pdf` |
 | After Class | Session 7 | Task-4: MCQs (Q21–Q25) | `After_class/Session_7/Session7_After_Class_Task4.pdf` |
 | After Class | Session 8 | Task-5: Python Foundations – Generating & Profiling Dirty Dataset | `After_class/Session_8/Session8_After_Class_Task5.pdf` |
+| In-Class | Session 9 | Book Reading (Group of 4): Online Shopping Multi-Format Wrangling | `Activity_Tasks/Online_Shopping_Wrangling/Online_Shopping_Activity_Task.pdf` |
+| After Class | Session 9 | Task-6: MCQs (Q26–Q30) | `After_class/Session_9/Session9_After_Class_Task6.pdf` |
 | GCR (CO1) | Assignment-1 | `CO1_AT1_Assignment-1`: CityCare Pipeline (Tasks 1–12 + Day-4, 50 Marks) | `CO1_Assignment/DW_A1_192424300_Report.pdf` & `CO1_Assignment/DW_A1_192424300_Code.zip` |

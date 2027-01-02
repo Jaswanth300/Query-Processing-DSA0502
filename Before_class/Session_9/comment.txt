@@ -1,0 +1,1 @@
+We have reviewed T1 pp. 192–196 and the SQLite documentation on primary and foreign keys, and practiced identifying key constraints across relational tables.

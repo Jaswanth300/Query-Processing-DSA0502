@@ -1,0 +1,1 @@
+During the Book Reading group of 4 activity, we analyzed the Online Shopping multi-format scenario (CSV, JSON, XML), implemented online_shopping_wrangler.py to deduplicate, clean missing values, and standardize dates/IDs, and compiled the report.
